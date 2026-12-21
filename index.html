@@ -1,1298 +1,912 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en" data-localized=""><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>David Marco — Custom Web Design for Small Businesses in Miami</title>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>David Marco — Web Design Studio</title>
-  <meta name="description" content="Modern landing pages for small businesses. Fast, beautiful, high-converting." />
-
-  <!-- Runs synchronously before #preloader ever paints, so an internal
-       navigation within the same tab session can skip the intro with zero
-       flash — see the .skip-preloader rule in style.css and initPreloader()
-       in main.js. -->
-  <script>
-    (function () {
-      try {
-        var nav = performance.getEntriesByType('navigation')[0];
-        var isReload = nav && nav.type === 'reload';
-        var fromSite = !!document.referrer && new URL(document.referrer).origin === location.origin;
-        var visited = sessionStorage.getItem('dm_visited') === '1' || fromSite;
-        if (visited && !isReload) document.documentElement.classList.add('skip-preloader');
-        sessionStorage.setItem('dm_visited', '1');
-      } catch (e) { }
-    })();
-  </script>
-
-  <!-- Preconnect -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800;900&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-    rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/style.css?v=90" />
-  <link rel="icon" href="assets/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
-  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
-</head>
-
+<meta name="theme-color" content="#fbf7ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff570e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="main.css"><link rel="canonical" href="https://thedavidmarco.com/"><link rel="alternate" hreflang="en" href="https://thedavidmarco.com/" data-path="./"><link rel="alternate" hreflang="ru" href="https://thedavidmarco.com/ru/" data-path="ru/"><link rel="alternate" hreflang="x-default" href="https://thedavidmarco.com/" data-path="./"><meta property="og:title" content="David Marco — Custom Web Design for Small Businesses in Miami"><meta property="og:description" content="Miami web designer David Marco builds landing pages from $349 and custom small business websites. Explore car rental and salon projects, pricing and turnaround times."><meta property="og:type" content="website"><meta property="og:site_name" content="David Marco Web Studio"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://thedavidmarco.com/"><meta property="og:image" content="https://thedavidmarco.com/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="David Marco — Custom Web Design for Small Businesses in Miami"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="David Marco — Custom Web Design for Small Businesses in Miami"><meta name="twitter:description" content="Miami web designer David Marco builds landing pages from $349 and custom small business websites. Explore car rental and salon projects, pricing and turnaround times."><meta name="twitter:image" content="https://thedavidmarco.com/assets/share.jpg"><meta name="description" content="Miami web designer David Marco builds landing pages from $349 and custom small business websites. Explore car rental and salon projects, pricing and turnaround times."><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://thedavidmarco.com/#page","url":"https://thedavidmarco.com/","name":"David Marco — Custom Web Design for Small Businesses in Miami","description":"Miami web designer David Marco builds landing pages from $349 and custom small business websites. Explore car rental and salon projects, pricing and turnaround times.","inLanguage":"en","isPartOf":{"@id":"https://thedavidmarco.com/#website"}},{"@type":"WebSite","@id":"https://thedavidmarco.com/#website","name":"David Marco Web Studio","url":"https://thedavidmarco.com/"},{"@type":"Organization","@id":"https://thedavidmarco.com/#studio","name":"David Marco Web Studio","url":"https://thedavidmarco.com/","telephone":"+19544455820","sameAs":["https://www.instagram.com/davitoo7/"],"founder":{"@type":"Person","name":"David Marco","image":"https://thedavidmarco.com/assets/david.webp"}},{"@type":"Service","name":"Web design in Miami","provider":{"@id":"https://thedavidmarco.com/#studio"},"areaServed":{"@type":"City","name":"Miami"},"offers":[{"@type":"Offer","name":"Start","priceCurrency":"USD","price":"349","url":"https://thedavidmarco.com/#pricing"},{"@type":"Offer","name":"Business","priceCurrency":"USD","price":"699","url":"https://thedavidmarco.com/#pricing"},{"@type":"Offer","name":"Premium","priceCurrency":"USD","price":"1199","url":"https://thedavidmarco.com/#pricing"}]},{"@type":"CreativeWork","name":"AG Motors Miami","url":"https://thedavidmarco.com/projects/ag-motors-miami.html"},{"@type":"CreativeWork","name":"Aurique by Diana","url":"https://thedavidmarco.com/projects/aurique-by-diana.html"},{"@type":"CreativeWork","name":"Resto Bistro","url":"https://thedavidmarco.com/projects/resto-bistro.html"}]}</script></head>
 <body>
-
-  <!-- ============================================================
-     PRELOADER
-     ============================================================ -->
-  <div id="preloader" role="status" aria-live="polite" aria-label="Loading">
-    <div class="preloader-inner">
-      <div class="pl-word" aria-hidden="true">
-        <span class="pl-letter">d</span><span class="pl-letter">a</span><span class="pl-letter">v</span><span
-          class="pl-letter">i</span><span class="pl-letter">d</span><span class="pl-letter pl-space">&nbsp;</span><span
-          class="pl-letter">m</span><span class="pl-letter">a</span><span class="pl-letter">r</span><span
-          class="pl-letter">c</span><span class="pl-letter">o</span>
-      </div>
-      <div class="preloader-bar">
-        <div class="preloader-bar-fill"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============================================================
-     HEADER
-     ============================================================ -->
-  <header id="header">
-    <div class="header-inner">
-
-      <!-- Logo -->
-      <a href="#hero" class="header-logo smooth-scroll">
-        <img src="img/logo-128.png"
-          srcset="img/logo-64.png 64w, img/logo-128.png 128w, img/logo-256.png 256w, img/logo-512.png 512w" sizes="68px"
-          alt="DAVITO logo" width="68" height="59" />
-      </a>
-
-      <!-- Nav (glass pill with sliding indicator) -->
-      <nav class="header-nav" id="headerNav" aria-label="Main">
-        <span class="nav-indicator" aria-hidden="true"></span>
-        <a href="#hero" class="nav-link smooth-scroll" data-ru="Главная" data-en="Home">Главная</a>
-        <a href="#about" class="nav-link smooth-scroll" data-ru="Про меня" data-en="About">Про меня</a>
-        <a href="#portfolio" class="nav-link smooth-scroll" data-ru="Портфолио" data-en="Projects">Портфолио</a>
-        <a href="#pricing" class="nav-link smooth-scroll" data-ru="Цены" data-en="Pricing">Цены</a>
-        <a href="#faq" class="nav-link smooth-scroll" data-ru="FAQ" data-en="FAQ">FAQ</a>
-      </nav>
-
-      <!-- Right side -->
-      <div class="header-right">
-        <!-- Language switcher -->
-        <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-          <button class="lang-btn" data-lang="ru" aria-label="Русский"><span class="flag flag-ru"></span><span
-              class="lang-code">RU</span></button>
-          <button class="lang-btn" data-lang="en" aria-label="English"><span class="flag flag-us"></span><span
-              class="lang-code">EN</span></button>
-        </div>
-
-        <!-- CTA (same button as in the hero) -->
-        <a href="#contact" class="btn-primary header-cta smooth-scroll" data-ru="Заказать сайт"
-          data-en="Order Website">Заказать сайт</a>
-
-        <!-- Hamburger -->
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile menu -->
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#hero" class="smooth-scroll" data-ru="Главная" data-en="Home">Главная</a>
-      <a href="#about" class="smooth-scroll" data-ru="Про меня" data-en="About">Про меня</a>
-      <a href="#portfolio" class="smooth-scroll" data-ru="Портфолио" data-en="Projects">Портфолио</a>
-      <a href="#pricing" class="smooth-scroll" data-ru="Цены" data-en="Pricing">Цены</a>
-      <a href="#faq" class="smooth-scroll" data-ru="FAQ" data-en="FAQ">FAQ</a>
-      <div class="mobile-lang">
-        <button class="lang-btn" data-lang="ru"><span class="flag flag-ru"></span>Русский</button>
-        <button class="lang-btn" data-lang="en"><span class="flag flag-us"></span>English</button>
-      </div>
-      <a href="#contact" class="btn-primary smooth-scroll" data-ru="Заказать сайт" data-en="Order Website">Заказать
-        сайт</a>
-    </div>
-  </header>
-
-  <!-- ============================================================
-     HERO
-     ============================================================ -->
-  <section id="hero">
-    <div class="hero-inner">
-      <!-- Character (left) -->
-      <div class="hero-visual fade-up delay-2">
-        <div class="hero-photo-wrap" id="heroPhotoWrap">
-          <video class="hero-photo" id="heroPhoto" src="img/hero-kiki.mp4" autoplay muted loop playsinline
-            preload="auto" poster="img/hero-kiki-poster.jpg" aria-label="David Marco mascot"></video>
-        </div>
-      </div>
-
-      <!-- Text (right) -->
-      <div class="hero-content">
-        <div class="hero-main">
-          <h1 class="hero-title hero-title--brand fade-up delay-1">
-            <span class="line">A strong <em>brand</em></span>
-            <span class="line">starts with a</span>
-            <span class="line">strong <em>website</em></span>
-          </h1>
-
-          <div class="hero-contacts fade-up delay-4">
-            <a href="https://wa.me/19544455820" target="_blank" rel="noopener noreferrer" class="hc-btn hc-wa">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="18" height="18" fill="currentColor"
-                aria-hidden="true">
-                <path
-                  d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
-              </svg>
-              <span data-ru="Написать в WhatsApp" data-en="WhatsApp Message">WhatsApp Message</span>
-            </a>
-            <a href="tel:+19544455820" class="hc-btn hc-call">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="17" height="17" fill="currentColor"
-                aria-hidden="true">
-                <path
-                  d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" />
-              </svg>
-              <span data-ru="Позвонить (954) 445-5820" data-en="Call (954) 445-5820">Call (954) 445-5820</span>
-            </a>
-            <a href="https://www.instagram.com/davitoo7/" target="_blank" rel="noopener noreferrer" class="hc-ig"
-              aria-label="Follow on Instagram" title="Follow on Instagram">
-              <svg viewBox="0 0 100 100" width="64" height="64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <defs>
-                  <clipPath id="igBody">
-                    <rect x="2" y="2" width="96" height="96" rx="21" />
-                  </clipPath>
-                  <linearGradient id="igCream" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#f6efe3" />
-                    <stop offset="1" stop-color="#d8ccb6" />
-                  </linearGradient>
-                  <linearGradient id="igBrown" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#a86d45" />
-                    <stop offset="1" stop-color="#7a4a2d" />
-                  </linearGradient>
-                  <radialGradient id="igGlass" cx=".38" cy=".34" r=".8">
-                    <stop offset="0" stop-color="#5f8a9b" />
-                    <stop offset=".45" stop-color="#274a5b" />
-                    <stop offset="1" stop-color="#0b1a23" />
-                  </radialGradient>
-                  <radialGradient id="igCore" cx=".5" cy=".5" r=".5">
-                    <stop offset="0" stop-color="#1a1410" />
-                    <stop offset=".6" stop-color="#2b3e4a" />
-                    <stop offset="1" stop-color="#13232c" />
-                  </radialGradient>
-                  <linearGradient id="igRing" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#fbf7ee" />
-                    <stop offset="1" stop-color="#c9bda6" />
-                  </linearGradient>
-                </defs>
-                <g clip-path="url(#igBody)">
-                  <rect width="100" height="100" fill="url(#igCream)" />
-                  <rect width="100" height="41" fill="url(#igBrown)" />
-                  <rect y="36" width="100" height="10" fill="#000" opacity=".07" />
-                  <!-- rainbow stripes -->
-                  <rect x="11.5" width="4.6" height="36" fill="#d8344a" />
-                  <rect x="16.1" width="4.6" height="36" fill="#ee8a2b" />
-                  <rect x="20.7" width="4.6" height="36" fill="#f1bf30" />
-                  <rect x="25.3" width="4.6" height="36" fill="#58a850" />
-                  <rect x="29.9" width="4.6" height="36" fill="#5088c8" />
-                </g>
-                <!-- viewfinder -->
-                <rect x="67" y="12" width="21" height="21" rx="6" fill="#3a2a22" />
-                <circle cx="77.5" cy="22.5" r="7.3" fill="url(#igGlass)" />
-                <circle cx="75.3" cy="20.3" r="1.7" fill="#fff" opacity=".55" />
-                <!-- main lens -->
-                <ellipse cx="50" cy="66" rx="27" ry="4" fill="#000" opacity=".16" />
-                <circle cx="50" cy="55" r="30" fill="url(#igRing)" stroke="#bfb29b" stroke-width=".8" />
-                <circle cx="50" cy="55" r="25.5" fill="url(#igGlass)" />
-                <circle cx="50" cy="55" r="17.5" fill="#0b1a23" opacity=".55" />
-                <circle cx="50" cy="55" r="13" fill="url(#igCore)" />
-                <circle cx="50" cy="55" r="6" fill="#0b0b0b" opacity=".75" />
-                <path d="M31.5 46 A22 22 0 0 1 56 33.4" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="3"
-                  stroke-linecap="round" />
-                <circle cx="63" cy="66" r="3" fill="#fff" opacity=".22" />
-                <!-- "Insta" tag -->
-                <rect x="9" y="31" width="30" height="11" rx="4" fill="#4a3a2f" stroke="#e9dfcf" stroke-width="1" />
-                <text x="24" y="39.2" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
-                  font-weight="700" font-size="8.4" fill="#fff">Insta</text>
-              </svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-actions fade-up delay-3">
-          <div class="hero-order">
-            <a href="#contact" class="btn-primary smooth-scroll" data-ru="Заказать сайт"
-              data-en="Order Website">Заказать сайт</a>
-            <a href="#contact" class="hero-arrow smooth-scroll" aria-label="Scroll to order">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3.6"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 8l7 7 7-7" />
-                <path d="M5 15l7 7 7-7" opacity=".55" />
-              </svg>
-            </a>
-          </div>
-          <a href="#portfolio" class="btn-outline smooth-scroll" data-ru="Смотреть работы" data-en="View Works">Смотреть
-            работы</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============================================================
-     READY STRIP
-     ============================================================ -->
-  <section class="hero-ready-strip">
-    <p class="ready-text" data-ru="Готов к новым проектам" data-en="Ready for new projects">Готов к новым проектам</p>
-  </section>
-
-  <!-- ============================================================
-     ABOUT
-     ============================================================ -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="about-grid">
-
-        <!-- Left -->
-        <div class="about-left anim">
-          <div class="section-tag" data-ru="Про меня" data-en="About Me">Про меня</div>
-          <h2 data-ru="Разработчик&nbsp;с душой&nbsp;дизайнера" data-en="Developer&nbsp;with a designer's&nbsp;soul">
-            Разработчик&nbsp;с душой&nbsp;дизайнера
-          </h2>
-          <p data-ru="Меня зовут Давид. Мне 29 лет, я живу в Майами и создаю современные лендинги для малого бизнеса по всему миру. Я убеждён: каждый бизнес заслуживает красивого и эффективного онлайн-присутствия — будь то маленькая пекарня или частная клиника."
-            data-en="My name is David. I'm 29, based in Miami, and I build modern landing pages for small businesses worldwide. I believe every business deserves a beautiful and effective online presence — whether it's a small bakery or a private clinic.">
-            Меня зовут Давид. Мне 29 лет, я живу в Майами и создаю современные лендинги для малого бизнеса по всему
-            миру. Я убеждён: каждый бизнес заслуживает красивого и эффективного онлайн-присутствия — будь то маленькая
-            пекарня или частная клиника.
-          </p>
-          <p data-ru="Мой подход прост: минималистичный дизайн, быстрая загрузка и фокус на конверсии. Каждый сайт — это не просто страница, а инструмент роста вашего бизнеса."
-            data-en="My approach is simple: minimalist design, fast loading and a focus on conversion. Every website is not just a page, but a growth tool for your business.">
-            Мой подход прост: минималистичный дизайн, быстрая загрузка и фокус на конверсии. Каждый сайт — это не просто
-            страница, а инструмент роста вашего бизнеса.
-          </p>
-        </div>
-
-        <!-- Right: cards -->
-        <div class="about-right anim delay-2">
-          <div class="about-cards">
-            <div class="about-card">
-              <div class="about-card-icon"></div>
-              <h4 data-ru="Быстро" data-en="Fast">Быстро</h4>
-              <p data-ru="Сдаю проекты в срок — никаких оправданий и задержек"
-                data-en="Deliver projects on time — no excuses or delays">Сдаю проекты в срок — никаких оправданий и
-                задержек</p>
-            </div>
-            <div class="about-card">
-              <div class="about-card-icon"></div>
-              <h4 data-ru="Конверсия" data-en="Conversion">Конверсия</h4>
-              <p data-ru="Каждый элемент сайта работает на увеличение заявок"
-                data-en="Every element works to increase leads">Каждый элемент сайта работает на увеличение заявок</p>
-            </div>
-            <div class="about-card">
-              <div class="about-card-icon"></div>
-              <h4 data-ru="Адаптивность" data-en="Responsive">Адаптивность</h4>
-              <p data-ru="Идеальное отображение на любом устройстве" data-en="Perfect display on any device">Идеальное
-                отображение на любом устройстве</p>
-            </div>
-            <div class="about-card">
-              <div class="about-card-icon"></div>
-              <h4 data-ru="Поддержка" data-en="Support">Поддержка</h4>
-              <p data-ru="На связи до и после запуска проекта" data-en="Available before and after project launch">На
-                связи до и после запуска проекта</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     SERVICES
-     ============================================================ -->
-  <section id="services" class="section section-dark">
-    <div class="container">
-      <div class="section-header anim">
-        <div class="section-tag" data-ru="Услуги" data-en="Services">Услуги</div>
-        <h2 data-ru="Что я делаю" data-en="What I do">Что я делаю</h2>
-      </div>
-
-      <div class="services-timeline">
-        <div class="timeline-line" aria-hidden="true"></div>
-
-        <div class="timeline-item timeline-item--left">
-          <div class="service-card anim delay-1">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="8 4 3 12 8 20" />
-                <polyline points="16 4 21 12 16 20" />
-              </svg>
-            </div>
-            <h3 data-ru="Разработка лендингов" data-en="Landing Development">Разработка лендингов</h3>
-            <p data-ru="Создаю современные одностраничные сайты с нуля — от дизайна до публикации."
-              data-en="I create modern one-page websites from scratch — from design to deployment.">Создаю современные
-              одностраничные сайты с нуля — от дизайна до публикации.</p>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-
-        <div class="timeline-item timeline-item--right">
-          <div class="service-card anim delay-2">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="14" height="10" rx="1.5" />
-                <line x1="6" y1="17" x2="12" y2="17" />
-                <rect x="15" y="9" width="7" height="12" rx="1.5" />
-              </svg>
-            </div>
-            <h3 data-ru="Адаптивный дизайн" data-en="Responsive Design">Адаптивный дизайн</h3>
-            <p data-ru="Сайт корректно отображается на телефоне, планшете и компьютере."
-              data-en="The site displays correctly on phones, tablets and computers.">Сайт корректно отображается на
-              телефоне, планшете и компьютере.</p>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-
-        <div class="timeline-item timeline-item--left">
-          <div class="service-card anim delay-3">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 12h4l2 3h4l2-3h4" />
-                <path d="M4 12v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6" />
-                <path d="M20 12 17 4H7L4 12" />
-              </svg>
-            </div>
-            <h3 data-ru="Формы заявок" data-en="Lead Forms">Формы заявок</h3>
-            <p data-ru="Подключаю форму заявок с мгновенными уведомлениями в WhatsApp, SMS и на email."
-              data-en="I connect a lead form with instant notifications via WhatsApp, SMS or email.">Подключаю
-              форму заявок с мгновенными уведомлениями в WhatsApp, SMS и на email.</p>
-            <div class="service-channels">
-              <span class="channel-chip">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-                  <path
-                    d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
-                </svg>
-                <span class="sr-only" data-ru="WhatsApp" data-en="WhatsApp">WhatsApp</span>
-              </span>
-              <span class="channel-chip">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M4 4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1v4l5-4h10a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4Z" />
-                </svg>
-                <span class="sr-only" data-ru="SMS" data-en="SMS">SMS</span>
-              </span>
-              <span class="channel-chip">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 477.867 477.867" fill="currentColor"
-                  aria-hidden="true">
-                  <path
-                    d="M460.8,68.267H17.067l221.867,182.75L463.309,68.779C462.488,68.539,461.649,68.368,460.8,68.267z" />
-                  <path
-                    d="M249.702,286.31c-6.288,5.149-15.335,5.149-21.623,0L0,98.406v294.127c0,9.426,7.641,17.067,17.067,17.067H460.8 c9.426,0,17.067-7.641,17.067-17.067V100.932L249.702,286.31z" />
-                </svg>
-                <span class="sr-only" data-ru="Email" data-en="Email">Email</span>
-              </span>
-            </div>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-
-        <div class="timeline-item timeline-item--right">
-          <div class="service-card anim delay-1">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="10.5" cy="10.5" r="6.5" />
-                <line x1="20" y1="20" x2="15.5" y2="15.5" />
-              </svg>
-            </div>
-            <h3 data-ru="SEO-оптимизация" data-en="SEO Optimization">SEO-оптимизация</h3>
-            <p data-ru="Базовая настройка метатегов, скорости загрузки и структуры страницы."
-              data-en="Basic setup of meta tags, loading speed and page structure.">Базовая настройка метатегов,
-              скорости загрузки и структуры страницы.</p>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-
-        <div class="timeline-item timeline-item--left">
-          <div class="service-card anim delay-2">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2c3 2 5 6 5 10 0 2-.5 4-1.5 5.5L12 22l-3.5-4.5C7.5 16 7 14 7 12c0-4 2-8 5-10Z" />
-                <circle cx="12" cy="10" r="2" />
-                <path d="M8.5 15.5 5 17l1-4" />
-                <path d="M15.5 15.5 19 17l-1-4" />
-              </svg>
-            </div>
-            <h3 data-ru="Хостинг и публикация" data-en="Hosting & Launch">Хостинг и публикация</h3>
-            <p data-ru="Помогаю выбрать домен, настроить хостинг и запустить сайт."
-              data-en="I help choose a domain, set up hosting and launch the site.">Помогаю выбрать домен, настроить
-              хостинг и запустить сайт.</p>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-
-        <div class="timeline-item timeline-item--right">
-          <div class="service-card anim delay-3">
-            <div class="service-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
-                <rect x="3" y="13" width="4" height="6" rx="1.5" />
-                <rect x="17" y="13" width="4" height="6" rx="1.5" />
-                <path d="M20 19v1a3 3 0 0 1-3 3h-3" />
-              </svg>
-            </div>
-            <h3 data-ru="Поддержка и правки" data-en="Support & Updates">Поддержка и правки</h3>
-            <p data-ru="После сдачи проекта остаюсь на связи и вношу необходимые изменения."
-              data-en="After delivery I stay in touch and make necessary changes.">После сдачи проекта остаюсь на связи
-              и вношу необходимые изменения.</p>
-          </div>
-          <span class="timeline-dot" aria-hidden="true"></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     SEO COMPARE (before/after drag slider)
-     ============================================================ -->
-  <section id="seo-compare" class="seo-compare">
-    <div class="compare-slider" id="compareSlider" style="--pos:50%">
-      <div class="compare-panel compare-panel--after">
-        <div class="compare-content">
-          <h2 data-ru="С SEO" data-en="With SEO">With SEO</h2>
-          <p data-ru="Быстро, заметно, впереди" data-en="Fast, Visible, Ahead">Fast, Visible, Ahead</p>
-        </div>
-        <div class="compare-img-frame">
-          <img src="img/seo-with.jpg" alt="With SEO" class="compare-img" />
-        </div>
-      </div>
-      <div class="compare-panel compare-panel--before" id="comparePanelBefore">
-        <div class="compare-content">
-          <h2 data-ru="Без SEO" data-en="Without SEO">Without SEO</h2>
-          <p data-ru="Медленно, теряется, отстаёт" data-en="Slow, Struggles, Stays Behind">Slow, Struggles, Stays Behind
-          </p>
-        </div>
-        <div class="compare-img-frame">
-          <img src="img/seo-without.jpg" alt="Without SEO" class="compare-img" />
-        </div>
-      </div>
-
-      <div class="compare-handle" id="compareHandle" role="slider" tabindex="0"
-        aria-label="Compare without and with SEO" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-        <span class="compare-handle-hit"></span>
-        <span class="compare-handle-line" aria-hidden="true"></span>
-        <span class="compare-handle-grip" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="9 6 3 12 9 18" />
-            <polyline points="15 6 21 12 15 18" />
-          </svg>
-        </span>
-      </div>
-    </div>
-
-    <div class="compare-footer">
-      <p class="compare-tagline" data-ru="<em>Сила</em> <em>оптимизации</em>"
-        data-en="The <em>Power</em> of <em>Optimization</em>">The <em>Power</em> of <em>Optimization</em></p>
-      <a href="#pricing" class="btn-primary smooth-scroll" data-ru="Заказать SEO-оптимизацию"
-        data-en="Order SEO Optimization">Order SEO Optimization</a>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     PORTFOLIO
-     ============================================================ -->
-  <section id="portfolio" class="section section-dark">
-    <div class="container">
-      <div class="section-header anim">
-        <div class="section-tag" data-ru="Портфолио" data-en="Projects">Портфолио</div>
-        <h2 data-ru="Мои работы" data-en="My Works">Мои работы</h2>
-        <p data-ru="Примеры лендингов для разных направлений бизнеса"
-          data-en="Landing page examples for different business niches">Примеры лендингов для разных направлений бизнеса
-        </p>
-      </div>
-
-      <div class="portfolio-track" id="portfolioTrack">
-
-        <!-- Card 1 — AG Motors Miami / RentCar -->
-        <a href="projects/ag-motors-miami.html" class="p-card">
-          <div class="p-card-tags">
-            <span class="p-num">/001/</span>
-            <span class="p-devtag" data-ru="Веб-дизайн и разработка" data-en="Web Design &amp; Development">Веб-дизайн и
-              разработка</span>
-          </div>
-          <div class="p-preview">
-            <img src="img/projects/ag-motors-miami-macbook.webp" alt="AG Motors Miami" class="p-img" width="1440" height="945" loading="lazy" draggable="false" />
-          </div>
-          <div class="p-info">
-            <div class="p-info-row">
-              <h3>AG Motors Miami</h3>
-              <span class="p-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </span>
-            </div>
-            <span class="p-tag" data-ru="Аренда авто" data-en="Car Rental">Аренда авто</span>
-          </div>
-        </a>
-
-        <!-- Card 2 — Aurique by Diana -->
-        <a href="projects/aurique-by-diana.html" class="p-card">
-          <div class="p-card-tags">
-            <span class="p-num">/002/</span>
-            <span class="p-devtag" data-ru="Веб-дизайн и разработка" data-en="Web Design &amp; Development">Веб-дизайн и
-              разработка</span>
-          </div>
-          <div class="p-preview">
-            <img src="img/projects/aurique-by-diana-macbook.webp" alt="Aurique by Diana" class="p-img" width="1440" height="945" loading="lazy" draggable="false" />
-          </div>
-          <div class="p-info">
-            <div class="p-info-row">
-              <h3>Aurique by Diana</h3>
-              <span class="p-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </span>
-            </div>
-            <span class="p-tag" data-ru="Мастер маникюра" data-en="Nail Studio">Мастер маникюра</span>
-          </div>
-        </a>
-
-        <!-- Card 3 — Resto Bistro -->
-        <a href="projects/resto-bistro.html" class="p-card">
-          <div class="p-card-tags">
-            <span class="p-num">/003/</span>
-            <span class="p-devtag" data-ru="Веб-дизайн и разработка" data-en="Web Design &amp; Development">Веб-дизайн и
-              разработка</span>
-          </div>
-          <div class="p-preview">
-            <img src="img/projects/resto-bistro-macbook.webp" alt="Resto Bistro" class="p-img" width="1440" height="945" loading="lazy" draggable="false" />
-          </div>
-          <div class="p-info">
-            <div class="p-info-row">
-              <h3>Resto Bistro</h3>
-              <span class="p-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </span>
-            </div>
-            <span class="p-tag" data-ru="Ресторан" data-en="Restaurant">Ресторан</span>
-          </div>
-        </a>
-
-        <!-- Card 4 — Frostline -->
-        <a href="projects/frostline.html" class="p-card">
-          <div class="p-card-tags">
-            <span class="p-num">/004/</span>
-            <span class="p-devtag" data-ru="Веб-дизайн и разработка" data-en="Web Design &amp; Development">Веб-дизайн и
-              разработка</span>
-          </div>
-          <div class="p-preview">
-            <img src="img/projects/frostline-macbook.webp" alt="Frostline" class="p-img" width="1440" height="945" loading="lazy" draggable="false" />
-          </div>
-          <div class="p-info">
-            <div class="p-info-row">
-              <h3>Frostline</h3>
-              <span class="p-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </span>
-            </div>
-            <span class="p-tag" data-ru="Горный курорт" data-en="Mountain Resort">Горный курорт</span>
-          </div>
-        </a>
-
-        <!-- Card 5 — Velluto Ice Cream -->
-        <a href="projects/velluto.html" class="p-card">
-          <div class="p-card-tags">
-            <span class="p-num">/005/</span>
-            <span class="p-devtag" data-ru="Веб-дизайн и разработка" data-en="Web Design &amp; Development">Веб-дизайн и
-              разработка</span>
-          </div>
-          <div class="p-preview">
-            <img src="img/projects/velluto-macbook.webp" alt="Velluto Ice Cream" class="p-img" width="1440" height="945" loading="lazy" draggable="false" />
-          </div>
-          <div class="p-info">
-            <div class="p-info-row">
-              <h3>Velluto</h3>
-              <span class="p-arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7" />
-                  <polyline points="7 7 17 7 17 17" />
-                </svg>
-              </span>
-            </div>
-            <span class="p-tag" data-ru="Мороженое" data-en="Ice Cream">Мороженое</span>
-          </div>
-        </a>
-
-      </div>
-
-      <div class="portfolio-controls">
-        <div class="portfolio-meta">
-          <span class="portfolio-hint">
-            <span data-ru="Листайте" data-en="Swipe">Листайте</span>
-            <svg class="portfolio-hint-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
-              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="4" y1="12" x2="20" y2="12" />
-              <polyline points="14 6 20 12 14 18" />
-            </svg>
-          </span>
-          <div class="portfolio-progress" aria-hidden="true"><span id="portfolioProgress"></span></div>
-        </div>
-        <div class="portfolio-nav">
-          <button type="button" class="portfolio-btn" id="portfolioPrev" aria-label="Previous project">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="20" y1="12" x2="4" y2="12" />
-              <polyline points="10 6 4 12 10 18" />
-            </svg>
-          </button>
-          <button type="button" class="portfolio-btn" id="portfolioNext" aria-label="Next project">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="4" y1="12" x2="20" y2="12" />
-              <polyline points="14 6 20 12 14 18" />
-            </svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     PROCESS
-     ============================================================ -->
-  <section id="process" class="section section-gray">
-    <div class="container">
-      <div class="section-header anim">
-        <div class="section-tag" data-ru="Как работаем" data-en="How We Work">Как работаем</div>
-        <h2 data-ru="4 шага к вашему сайту" data-en="4 steps to your website">4 шага к вашему сайту</h2>
-      </div>
-
-      <div class="process-row">
-        <div class="process-step anim">
-          <div class="step-num">01</div>
-          <h3 data-ru="Консультация" data-en="Consultation">Консультация</h3>
-          <p data-ru="Обсуждаем ваш бизнес, цели и пожелания. Задаю правильные вопросы, чтобы сайт работал на вас."
-            data-en="We discuss your business, goals and wishes. I ask the right questions to make the site work for you.">
-            Обсуждаем ваш бизнес, цели и пожелания. Задаю правильные вопросы, чтобы сайт работал на вас.</p>
-        </div>
-        <div class="process-step anim delay-1">
-          <div class="step-num">02</div>
-          <h3 data-ru="Дизайн" data-en="Design">Дизайн</h3>
-          <p data-ru="Разрабатываю макет с учётом вашего бренда и целевой аудитории. Вы видите результат до начала вёрстки."
-            data-en="I develop a layout considering your brand and target audience. You see the result before coding begins.">
-            Разрабатываю макет с учётом вашего бренда и целевой аудитории. Вы видите результат до начала вёрстки.</p>
-        </div>
-        <div class="process-step anim delay-2">
-          <div class="step-num">03</div>
-          <h3 data-ru="Разработка" data-en="Development">Разработка</h3>
-          <p data-ru="Верстаю сайт, добавляю анимации и адаптацию. Подключаю форму заявок в ваш WhatsApp."
-            data-en="I code the site, add animations and responsiveness. Connect the lead form to your WhatsApp.">
-            Верстаю сайт, добавляю анимации и адаптацию. Подключаю форму заявок в ваш WhatsApp.</p>
-        </div>
-        <div class="process-step anim delay-3">
-          <div class="step-num">04</div>
-          <h3 data-ru="Запуск" data-en="Launch">Запуск</h3>
-          <p data-ru="Публикую сайт, помогаю с доменом и хостингом. Ваш бизнес готов работать в сети."
-            data-en="I publish the site, help with domain and hosting. Your business is ready to work online.">Публикую
-            сайт, помогаю с доменом и хостингом. Ваш бизнес готов работать в сети.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     PRICING
-     ============================================================ -->
-  <section id="pricing" class="section">
-    <div class="container">
-      <div class="section-header anim">
-        <div class="section-tag" data-ru="Тарифы" data-en="Pricing">Тарифы</div>
-        <h2 data-ru="Простые и понятные цены" data-en="Simple and clear pricing">Простые и понятные цены</h2>
-        <p data-ru="Без скрытых платежей и неожиданных доплат" data-en="No hidden fees or unexpected surcharges">Без
-          скрытых платежей и неожиданных доплат</p>
-      </div>
-
-      <div class="pricing-row">
-
-        <!-- Plan 1: Start -->
-        <div class="price-card anim">
-          <div class="price-head">
-            <div class="price-name" data-ru="Старт" data-en="Start">Старт</div>
-            <div class="price-val">
-              <span class="price-cur">$</span><span class="price-num">349</span>
-            </div>
-            <div class="price-sub" data-ru="Для тех, кто только выходит в онлайн" data-en="For those just going online">
-              Для тех, кто только выходит в онлайн</div>
-          </div>
-          <div class="price-flat-row">
-            <span data-ru="Фиксированная цена" data-en="Flat rate">Фиксированная цена</span>
-            <span class="price-flat-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="4 12 9 17 20 5" />
-              </svg>
-            </span>
-          </div>
-          <div class="price-included-label" data-ru="Что включено" data-en="What's Included">Что включено</div>
-          <ul class="price-list">
-            <li class="yes" data-ru="Одностраничный лендинг" data-en="One-page landing">Одностраничный лендинг</li>
-            <li class="yes" data-ru="Адаптивный дизайн" data-en="Responsive design">Адаптивный дизайн</li>
-            <li class="yes" data-ru="Форма обратной связи" data-en="Contact form">Форма обратной связи</li>
-            <li class="yes" data-ru="Базовая SEO-оптимизация" data-en="Basic SEO">Базовая SEO-оптимизация</li>
-            <li class="yes" data-ru="Помощь с публикацией" data-en="Publishing help">Помощь с публикацией</li>
-            <li class="yes" data-ru="1 правка после сдачи" data-en="1 revision">1 правка после сдачи</li>
-            <li class="no" data-ru="Анимации и scroll-эффекты" data-en="Animations & scroll effects">Анимации и
-              scroll-эффекты</li>
-            <li class="no" data-ru="Поддержка 30 дней" data-en="30-day support">Поддержка 30 дней</li>
-          </ul>
-          <div class="price-time" data-ru="⏱ Срок: 3–4 дня" data-en="⏱ Delivery: 3–4 days">⏱ Срок: 3–4 дня</div>
-          <a href="#contact" class="btn-outline smooth-scroll price-btn" data-ru="Заказать" data-en="Order">Заказать</a>
-        </div>
-
-        <!-- Plan 2: Business (recommended) -->
-        <div class="price-card price-card--hot anim delay-2">
-          <div class="reco-badge" data-ru="Рекомендуем" data-en="Recommended">Рекомендуем</div>
-          <div class="price-head">
-            <div class="price-name" data-ru="Бизнес" data-en="Business">Бизнес</div>
-            <div class="price-val">
-              <span class="price-cur">$</span><span class="price-num">699</span>
-            </div>
-            <div class="price-sub" data-ru="Для тех, кто хочет выделиться среди конкурентов"
-              data-en="For those who want to stand out from competitors">Для тех, кто хочет выделиться среди конкурентов
-            </div>
-          </div>
-          <div class="price-flat-row">
-            <span data-ru="Фиксированная цена" data-en="Flat rate">Фиксированная цена</span>
-            <span class="price-flat-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="4 12 9 17 20 5" />
-              </svg>
-            </span>
-          </div>
-          <div class="price-included-label" data-ru="Что включено" data-en="What's Included">Что включено</div>
-          <ul class="price-list">
-            <li class="yes" data-ru="Многосекционный лендинг" data-en="Multi-section landing">Многосекционный лендинг
-            </li>
-            <li class="yes" data-ru="Адаптивный дизайн" data-en="Responsive design">Адаптивный дизайн</li>
-            <li class="yes" data-ru="Анимации и scroll-эффекты" data-en="Animations & scroll effects">Анимации и
-              scroll-эффекты</li>
-            <li class="yes" data-ru="Форма заявок → WhatsApp" data-en="Lead form → WhatsApp">Форма заявок → WhatsApp
-            </li>
-            <li class="yes" data-ru="Продвинутая SEO-оптимизация" data-en="Advanced SEO">Продвинутая SEO-оптимизация
-            </li>
-            <li class="yes" data-ru="Помощь с доменом и хостингом" data-en="Domain & hosting help">Помощь с доменом и
-              хостингом</li>
-            <li class="yes" data-ru="3 правки после сдачи" data-en="3 revisions">3 правки после сдачи</li>
-            <li class="yes" data-ru="Поддержка 30 дней" data-en="30-day support">Поддержка 30 дней</li>
-          </ul>
-          <div class="price-time" data-ru="⏱ Срок: 5–7 дней" data-en="⏱ Delivery: 5–7 days">⏱ Срок: 5–7 дней</div>
-          <a href="#contact" class="btn-primary smooth-scroll price-btn" data-ru="Заказать" data-en="Order">Заказать</a>
-        </div>
-
-        <!-- Plan 3: Premium -->
-        <div class="price-card anim delay-3">
-          <div class="price-head">
-            <div class="price-name" data-ru="Премиум" data-en="Premium">Премиум</div>
-            <div class="price-val">
-              <span class="price-cur">$</span><span class="price-num">1199</span>
-            </div>
-            <div class="price-sub" data-ru="Для тех, кому нужен полноценный сайт с расширенными возможностями"
-              data-en="For those who need a full website with advanced capabilities">Для тех, кому нужен полноценный
-              сайт с расширенными возможностями</div>
-          </div>
-          <div class="price-flat-row">
-            <span data-ru="Фиксированная цена" data-en="Flat rate">Фиксированная цена</span>
-            <span class="price-flat-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="4 12 9 17 20 5" />
-              </svg>
-            </span>
-          </div>
-          <div class="price-included-label" data-ru="Что включено" data-en="What's Included">Что включено</div>
-          <ul class="price-list">
-            <li class="yes" data-ru="Многостраничный сайт (до 5 страниц)" data-en="Multi-page website (up to 5 pages)">
-              Многостраничный сайт (до 5 страниц)</li>
-            <li class="yes" data-ru="Всё из тарифа «Бизнес»" data-en="Everything in Business plan">Всё из тарифа
-              «Бизнес»</li>
-            <li class="yes" data-ru="Индивидуальный дизайн разделов" data-en="Custom section design">Индивидуальный
-              дизайн разделов</li>
-            <li class="yes" data-ru="Расширенная аналитика" data-en="Advanced analytics">Расширенная аналитика</li>
-            <li class="yes" data-ru="Приоритетная поддержка 60 дней" data-en="Priority 60-day support">Приоритетная
-              поддержка 60 дней</li>
-            <li class="yes" data-ru="5 правок после сдачи" data-en="5 revisions">5 правок после сдачи</li>
-            <li class="yes" data-ru="Личная онбординг-консультация" data-en="Personal onboarding call">Личная
-              онбординг-консультация</li>
-          </ul>
-          <div class="price-time" data-ru="⏱ Срок: 10–14 дней" data-en="⏱ Delivery: 10–14 days">⏱ Срок: 10–14 дней</div>
-          <a href="#contact" class="btn-outline smooth-scroll price-btn" data-ru="Заказать" data-en="Order">Заказать</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     REVIEWS
-     ============================================================ -->
-  <section id="reviews" class="section section-dark">
-    <div class="container">
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <symbol id="google-g" viewBox="0 0 18 18"><path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.874 2.684-6.615z" />
-            <path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" />
-            <path fill="#FBBC05" d="M3.964 10.706A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.038l3.007-2.332z" />
-            <path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.962L3.964 7.294C4.672 5.167 6.656 3.58 9 3.58z" /></symbol>
-      </svg>
-      <div class="section-header reviews-header anim">
-        <div class="reviews-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-        <div class="section-tag" data-ru="Отзывы" data-en="Reviews">Отзывы</div>
-        <h2 data-ru="Что говорят клиенты" data-en="What Clients Say">Что говорят клиенты</h2>
-        <a href="https://g.page/r/CXDAESpnKGIWEBM" target="_blank" rel="noopener noreferrer" class="reviews-badge">
-          <svg class="reviews-g" width="16" height="16" aria-hidden="true"><use href="#google-g" /></svg>
-          <strong>5.0</strong>
-          <span aria-hidden="true">·</span>
-          <span data-ru="10+ отзывов на Google" data-en="10+ reviews on Google">10+ отзывов на Google</span>
-          <svg class="reviews-badge-arrow" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor"
-            stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="7" y1="17" x2="17" y2="7" />
-            <polyline points="7 7 17 7 17 17" />
-          </svg>
-        </a>
-      </div>
-
-      <div class="reviews-grid anim">
-
-        <article class="review-card">
-          <div class="review-head">
-            <img class="review-avatar" src="img/reviews/aren.webp" alt="Aren" width="96" height="96" loading="lazy" />
-            <div class="review-meta">
-              <span class="review-name">Aren</span>
-              <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-            </div>
-            <svg class="review-google" width="20" height="20" role="img" aria-label="Google review"><use href="#google-g" /></svg>
-          </div>
-          <p class="review-text">“The website looks modern, works smoothly, and perfectly represents my business.”</p>
-        </article>
-
-        <article class="review-card">
-          <div class="review-head">
-            <img class="review-avatar" src="img/reviews/armine.webp" alt="Armine" width="96" height="96" loading="lazy" />
-            <div class="review-meta">
-              <span class="review-name">Armine</span>
-              <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-            </div>
-            <svg class="review-google" width="20" height="20" role="img" aria-label="Google review"><use href="#google-g" /></svg>
-          </div>
-          <p class="review-text">“Everything turned out beautiful, simple, and convenient. I highly recommend David!”</p>
-        </article>
-
-        <article class="review-card">
-          <div class="review-head">
-            <span class="review-avatar review-avatar--initials" aria-hidden="true">AM</span>
-            <div class="review-meta">
-              <span class="review-name">A. Melkonyan</span>
-              <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-            </div>
-            <svg class="review-google" width="20" height="20" role="img" aria-label="Google review"><use href="#google-g" /></svg>
-          </div>
-          <p class="review-text">“They absolutely nailed it. The website is clean, modern, and a perfect fit for my business.”</p>
-        </article>
-
-        <article class="review-card">
-          <div class="review-head">
-            <img class="review-avatar" src="img/reviews/rubik.webp" alt="Rubik" width="96" height="96" loading="lazy" />
-            <div class="review-meta">
-              <span class="review-name">Rubik</span>
-              <span class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
-            </div>
-            <svg class="review-google" width="20" height="20" role="img" aria-label="Google review"><use href="#google-g" /></svg>
-          </div>
-          <p class="review-text">“A modern, professional website that looks great and is very easy for my clients to use.”</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     FAQ
-     ============================================================ -->
-  <section id="faq" class="section section-gray">
-    <div class="container">
-      <div class="section-header anim">
-        <h2 data-ru="<em>Часто</em> задаваемые вопросы" data-en="<em>Frequently</em> Asked Questions"><em>Часто</em>
-          задаваемые вопросы</h2>
-      </div>
-
-      <div class="faq-wrap anim">
-
-        <div class="faq-item">
-          <button class="faq-q">
-            <span data-ru="Сколько времени занимает создание сайта?"
-              data-en="How long does it take to build a website?">Сколько времени занимает создание сайта?</span>
-            <span class="faq-plus">+</span>
-          </button>
-          <div class="faq-a">
-            <p data-ru="Зависит от тарифа. Тариф «Старт» — 3–4 рабочих дня, тариф «Бизнес» — 5–7 рабочих дней. Точные сроки обсуждаем на консультации."
-              data-en="It depends on the plan. 'Start' — 3–4 business days, 'Business' — 5–7 business days. Exact timelines are discussed at the consultation.">
-              Зависит от тарифа. Тариф «Старт» — 3–4 рабочих дня, тариф «Бизнес» — 5–7 рабочих дней. Точные сроки
-              обсуждаем на консультации.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q">
-            <span data-ru="Работаете ли вы с малым бизнесом?" data-en="Do you work with small businesses?">Работаете ли
-              вы с малым бизнесом?</span>
-            <span class="faq-plus">+</span>
-          </button>
-          <div class="faq-a">
-            <p data-ru="Да, именно малый бизнес — моя специализация. Я работаю с барбершопами, кафе, стоматологиями, фитнес-студиями и другими локальными бизнесами."
-              data-en="Yes, small business is my specialization. I work with barbershops, cafes, dental clinics, fitness studios and other local businesses.">
-              Да, именно малый бизнес — моя специализация. Я работаю с барбершопами, кафе, стоматологиями,
-              фитнес-студиями и другими локальными бизнесами.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q">
-            <span data-ru="Помогаете с доменом и хостингом?" data-en="Do you help with domain and hosting?">Помогаете с
-              доменом и хостингом?</span>
-            <span class="faq-plus">+</span>
-          </button>
-          <div class="faq-a">
-            <p data-ru="Да. Помогу выбрать домен, настроить хостинг и опубликовать сайт. Вам не нужно разбираться в технической стороне — я всё сделаю сам."
-              data-en="Yes. I'll help choose a domain, set up hosting and publish the site. You don't need to deal with the technical side — I'll handle everything.">
-              Да. Помогу выбрать домен, настроить хостинг и опубликовать сайт. Вам не нужно разбираться в технической
-              стороне — я всё сделаю сам.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q">
-            <span data-ru="Будет ли сайт адаптирован под телефон?" data-en="Will the site work on mobile?">Будет ли сайт
-              адаптирован под телефон?</span>
-            <span class="faq-plus">+</span>
-          </button>
-          <div class="faq-a">
-            <p data-ru="Абсолютно. Все мои сайты корректно отображаются на телефонах, планшетах и компьютерах. Адаптивность — обязательная часть каждого проекта."
-              data-en="Absolutely. All my sites display correctly on phones, tablets and computers. Responsiveness is a mandatory part of every project.">
-              Абсолютно. Все мои сайты корректно отображаются на телефонах, планшетах и компьютерах. Адаптивность —
-              обязательная часть каждого проекта.
-            </p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q">
-            <span data-ru="Можно вносить правки после сдачи?" data-en="Can changes be made after delivery?">Можно
-              вносить правки после сдачи?</span>
-            <span class="faq-plus">+</span>
-          </button>
-          <div class="faq-a">
-            <p data-ru="Да. В течение 14 дней после сдачи проекта правки включены в стоимость (в рамках вашего тарифа). После этого — по договорённости."
-              data-en="Yes. Within 14 days after delivery, revisions are included in the price (within your plan). After that — by agreement.">
-              Да. В течение 14 дней после сдачи проекта правки включены в стоимость (в рамках вашего тарифа). После
-              этого — по договорённости.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     CONTACT
-     ============================================================ -->
-  <section id="contact" class="section section-dark">
-    <div class="container">
-      <div class="contact-grid">
-
-        <!-- Left: heading + CTA -->
-        <div class="contact-left anim">
-          <div class="contact-badge">
-            <span class="contact-badge-bar" aria-hidden="true"></span>
-            <span data-ru="Контакты" data-en="Contact">Контакты</span>
-          </div>
-          <h2 data-ru="Начнём работу?" data-en="Ready to start?">Начнём работу?</h2>
-          <p data-ru="Оставьте заявку — отвечу в течение 24 часов"
-            data-en="Leave a request — I'll reply within 24 hours">Оставьте заявку — отвечу в течение 24 часов</p>
-
-          <a href="mailto:davidmarco.prod@gmail.com" class="contact-link">
-            <span class="contact-link-label" data-ru="Написать мне" data-en="Get in touch">Написать мне</span>
-            <span class="contact-link-value">
-              <span data-ru="Связаться со мной" data-en="Contact With Me">Contact With Me</span>
-              <svg class="contact-link-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none"
-                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <line x1="7" y1="17" x2="17" y2="7" />
-                <polyline points="7 7 17 7 17 17" />
-              </svg>
-            </span>
-          </a>
-        </div>
-
-        <!-- Form -->
-        <div class="contact-form-wrap anim delay-2">
-          <form id="contactForm" novalidate>
-            <div class="field-dark">
-              <label for="fname" data-ru="Ваше имя" data-en="Name">Ваше имя</label>
-              <input type="text" id="fname" data-ru-placeholder="Ваше имя" data-en-placeholder="Your name"
-                placeholder="Ваше имя" required autocomplete="off" />
-            </div>
-            <div class="field-dark">
-              <label for="fphone" data-ru="Телефон или WhatsApp" data-en="Phone">Телефон или WhatsApp</label>
-              <input type="text" id="fphone" data-ru-placeholder="Ваш номер" data-en-placeholder="Your number"
-                placeholder="Ваш номер" required autocomplete="off" />
-            </div>
-            <div class="field-dark">
-              <label for="femail" data-ru="Email (необязательно)" data-en="Email">Email (необязательно)</label>
-              <input type="email" id="femail" data-ru-placeholder="Ваш email" data-en-placeholder="Enter your email"
-                placeholder="Ваш email" autocomplete="off" />
-            </div>
-            <div class="field-dark">
-              <label data-ru="Выберите тариф" data-en="Select Plan">Выберите тариф</label>
-              <div class="plan-toggle" id="planToggle">
-                <button type="button" class="plan-opt" data-plan="Start" data-ru="Старт" data-en="Start">Старт</button>
-                <button type="button" class="plan-opt" data-plan="Business" data-ru="Бизнес"
-                  data-en="Business">Бизнес</button>
-                <button type="button" class="plan-opt" data-plan="Premium" data-ru="Премиум"
-                  data-en="Premium">Премиум</button>
-              </div>
-            </div>
-            <div class="field-dark">
-              <label for="fmessage" data-ru="Расскажите о своём бизнесе" data-en="Send Message">Расскажите о своём
-                бизнесе</label>
-              <textarea id="fmessage" data-ru-placeholder="Расскажите подробнее" data-en-placeholder="Give us more info"
-                placeholder="Расскажите подробнее" rows="4"></textarea>
-            </div>
-            <label class="policy-check" for="fagree">
-              <input type="checkbox" id="fagree" required />
-              <span class="policy-check-box" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3.2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="4 12 9 17 20 5" />
-                </svg>
-              </span>
-              <span class="policy-check-text"
-                data-ru='Я согласен(а) с <a href="privacy-policy.html" target="_blank" rel="noopener">политикой конфиденциальности</a>'
-                data-en='I agree to the <a href="privacy-policy.html" target="_blank" rel="noopener">privacy policy</a>'>Я
-                согласен(а) с <a href="privacy-policy.html" target="_blank" rel="noopener">политикой
-                  конфиденциальности</a></span>
-            </label>
-            <button type="submit" class="btn-primary btn-full" id="submitBtn" data-ru="Отправить заявку →"
-              data-en="Send Request →">
-              Отправить заявку →
-            </button>
-          </form>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-     FOOTER
-     ============================================================ -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-top">
-        <a href="#hero" class="footer-logo smooth-scroll">
-          <img src="img/logo-128.png"
-            srcset="img/logo-64.png 64w, img/logo-128.png 128w, img/logo-256.png 256w, img/logo-512.png 512w"
-            sizes="120px" alt="DAVITO logo" width="120" height="105" />
-        </a>
-
-        <nav class="footer-col">
-          <span class="footer-col-label" data-ru="/Навигация/" data-en="/Navigation/">/Навигация/</span>
-          <a href="#hero" class="footer-col-link smooth-scroll" data-ru="Главная" data-en="Home">Главная</a>
-          <a href="#about" class="footer-col-link smooth-scroll" data-ru="Про меня" data-en="About">Про меня</a>
-          <a href="#portfolio" class="footer-col-link smooth-scroll" data-ru="Портфолио"
-            data-en="Projects">Портфолио</a>
-          <a href="#pricing" class="footer-col-link smooth-scroll" data-ru="Цены" data-en="Pricing">Цены</a>
-          <a href="#faq" class="footer-col-link smooth-scroll" data-ru="FAQ" data-en="FAQ">FAQ</a>
-        </nav>
-
-        <nav class="footer-col">
-          <span class="footer-col-label" data-ru="/Ресурсы/" data-en="/Resources/">/Ресурсы/</span>
-          <a href="privacy-policy.html" class="footer-col-link" data-ru="Политика конфиденциальности"
-            data-en="Privacy Policy">Политика конфиденциальности</a>
-          <a href="terms-conditions.html" class="footer-col-link" data-ru="Условия использования"
-            data-en="Terms &amp; Conditions">Условия использования</a>
-        </nav>
-      </div>
-
-      <div class="footer-social-block">
-        <span class="footer-col-label" data-ru="/Соцсети/" data-en="/Socials/">/Соцсети/</span>
-        <div class="footer-social-row">
-          <a href="https://wa.me/19544455820" target="_blank" rel="noopener noreferrer" class="footer-social-item"
-            aria-label="WhatsApp">
-            <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-              <path
-                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
-            </svg>
-          </a>
-          <a href="https://g.page/r/CXDAESpnKGIWEBM/review" target="_blank" rel="noopener noreferrer"
-            class="footer-social-item" aria-label="Google">
-            <svg viewBox="0 0 488 512" fill="currentColor" aria-hidden="true">
-              <path
-                d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z" />
-            </svg>
-          </a>
-          <a href="https://www.instagram.com/davitoo7/" target="_blank" rel="noopener noreferrer"
-            class="footer-social-item" aria-label="Instagram">
-            <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-              <path
-                d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
-            </svg>
-          </a>
-          <a href="https://www.youtube.com/@davitomain" target="_blank" rel="noopener noreferrer"
-            class="footer-social-item" aria-label="YouTube">
-            <svg viewBox="0 0 576 512" fill="currentColor" aria-hidden="true">
-              <path
-                d="M549.655 148.28c-6.281-23.64-24.041-42.396-47.655-48.685C462.923 85 288 85 288 85S113.077 85 74 99.595c-23.614 6.289-41.374 25.045-47.655 48.685-12.614 47.328-12.614 147.717-12.614 147.717s0 100.39 12.614 147.718c6.281 23.64 24.041 42.396 47.655 48.684C113.077 427 288 427 288 427s174.923 0 214-14.595c23.614-6.289 41.374-25.045 47.655-48.685 12.614-47.328 12.614-147.718 12.614-147.718s0-100.389-12.614-147.717zM240 336V176l144 80-144 80z" />
-            </svg>
-          </a>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="LinkedIn">
-            <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-              <path
-                d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="footer-divider"></div>
-
-      <div class="footer-bottom">
-        <p class="footer-copy" data-ru="© 2026 David Marco Web Studio. Все права защищены."
-          data-en="© 2026 David Marco Web Studio. All rights reserved.">
-          © 2026 David Marco Web Studio. Все права защищены.
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ============================================================
-     THANK YOU MODAL
-     ============================================================ -->
-  <div class="modal-overlay" id="thankYouModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-box" id="modalBox">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Close">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
-          stroke-linecap="round">
-          <line x1="5" y1="5" x2="19" y2="19" />
-          <line x1="19" y1="5" x2="5" y2="19" />
-        </svg>
-      </button>
-
-      <img src="img/logo-128.png" srcset="img/logo-64.png 64w, img/logo-128.png 128w, img/logo-256.png 256w"
-        sizes="56px" alt="DAVITO logo" class="modal-logo" width="56" height="49" />
-
-      <div class="modal-icon" id="modalIcon">
-        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5 13l4 4L19 7" />
-        </svg>
-      </div>
-
-      <h3 class="modal-title" id="modalTitle" data-ru="Сообщение успешно отправлено"
-        data-en="Message sent successfully">Сообщение успешно отправлено</h3>
-      <p class="modal-text" data-ru="Мы свяжемся с вами в ближайшее время" data-en="We'll get back to you soon">Мы
-        свяжемся с вами в ближайшее время</p>
-
-      <button type="button" class="btn-primary modal-btn" id="modalOkBtn" data-ru="Понятно"
-        data-en="Got it">Понятно</button>
-    </div>
-  </div>
-
-  <!-- ============================================================
-     FLOATING CONTACT BUTTON
-     ============================================================ -->
-  <button type="button" class="contact-fab" id="contactFabBtn" aria-haspopup="true" aria-expanded="false"
-    aria-controls="contactFabPanel">
-    <svg class="fab-btn-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
-      stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path
-        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-    </svg>
-    <span data-ru="Отправить сообщение" data-en="Send a message">Отправить сообщение</span>
-  </button>
-
-  <div class="contact-fab-panel" id="contactFabPanel" role="dialog" aria-modal="false" aria-label="Contact options">
-    <div class="fab-panel-header">
-      <span class="fab-panel-title" data-ru="Написать мне" data-en="Message me">Написать мне</span>
-      <button type="button" class="fab-panel-close" id="contactFabClose" aria-label="Close">
-        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"
-          stroke-linecap="round">
-          <line x1="5" y1="5" x2="19" y2="19" />
-          <line x1="19" y1="5" x2="5" y2="19" />
-        </svg>
-      </button>
-    </div>
-
-    <a href="https://wa.me/19544455820" target="_blank" rel="noopener noreferrer" class="fab-panel-item">
-      <span class="fab-panel-icon fab-icon--whatsapp">
-        <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-          <path
-            d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
-        </svg>
-      </span>
-      <span class="fab-panel-text" data-ru="Написать в WhatsApp" data-en="Send to WhatsApp">Написать в WhatsApp</span>
-    </a>
-
-    <a href="mailto:davidmarco.prod@gmail.com" class="fab-panel-item">
-      <span class="fab-panel-icon fab-icon--email">
-        <svg viewBox="0 0 48 48" aria-hidden="true">
-          <path fill="#4caf50" d="M45,16.2l-5,2.75l-5,4.75L35,40h7c1.657,0,3-1.343,3-3V16.2z"></path>
-          <path fill="#1e88e5" d="M3,16.2l3.614,1.71L13,23.7V40H6c-1.657,0-3-1.343-3-3V16.2z"></path>
-          <polygon fill="#e53935" points="35,11.2 24,19.45 13,11.2 12,17 13,23.7 24,31.95 35,23.7 36,17"></polygon>
-          <path fill="#c62828"
-            d="M3,12.298V16.2l10,7.5V11.2L9.876,8.859C9.132,8.301,8.228,8,7.298,8h0C4.924,8,3,9.924,3,12.298z"></path>
-          <path fill="#fbc02d"
-            d="M45,12.298V16.2l-10,7.5V11.2l3.124-2.341C38.868,8.301,39.772,8,40.702,8h0 C43.076,8,45,9.924,45,12.298z">
-          </path>
-        </svg>
-      </span>
-      <span class="fab-panel-text" data-ru="Написать на Email" data-en="Send to Email">Написать на Email</span>
-    </a>
-  </div>
-  <div class="contact-fab-overlay" id="contactFabOverlay"></div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
-  <script src="js/main.js?v=26"></script>
-</body>
-
-</html>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"></path></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></symbol>
+<symbol id="google-g" viewBox="0 0 18 18"><path fill="currentColor" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.874 2.684-6.615z"></path><path fill="currentColor" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z"></path><path fill="currentColor" d="M3.964 10.706A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.038l3.007-2.332z"></path><path fill="currentColor" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.962L3.964 7.294C4.672 5.167 6.656 3.58 9 3.58z"></path></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 0 3.32 7.9 8.55.71-6.52 5.59 2 8.37L12 18.11l-7.35 4.46 2-8.37L.13 8.61l8.55-.71Z"></path></symbol>
+<symbol id="whatsapp" viewBox="0 0 24 24"><path d="M5 18a9 9 0 1 1 3 2l-5 1Z"></path><path stroke="none" fill="currentColor" d="M8 7q1-.4 1.4.2l1.1 2.35q.1.5-.83 1.4.5 1.5 3.2 3l1-1.15q.3-.3.7-.11l2.29 1.18q.6.6-.14 1.9c-2.4 3.5-12.56-5.3-8.72-8.77Z"></path></symbol>
+</svg>
+<div id="home"></div><div class="bar">
+<header class="wrap">
+<a class="logo" href="#home" aria-label="David Marco"><svg viewBox="0 0 110 52"><circle cx="21" cy="31" r="13.5"></circle><path d="M34.5 7V44.5 31C34.5 13 60 13 60 31V44.5 31C60 13 85.5 13 85.5 31V44.5"></path><circle cx="103" cy="44.5" r="6.9" fill="var(--hot)" stroke="none"></circle></svg></a>
+<nav id="nav" aria-label="Navigation"><i aria-hidden="true"></i><a href="#work">Work</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<div class="tools">
+<div class="language"><button id="lang" aria-expanded="false" aria-controls="langs"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.2" ry="9.5"></ellipse><path d="M3 12h18"></path></svg><b>EN</b><svg viewBox="0 0 12 8"><path d="m1 1 5 5 5-5"></path></svg></button>
+<div id="langs" hidden=""><a href="./" lang="en" hreflang="en">English</a><a href="ru/" lang="ru" hreflang="ru">Русский</a></div></div>
+<button data-open="quote" class="btn dark"><span>Let’s talk</span><svg><use href="#up"></use></svg></button>
+<button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div>
+</header></div>
+<main><div class="opening"><section class="wrap hero">
+<div class="copy">
+<h1><span>Websites</span> <br><span>that </span><em><span>sell</span><i aria-hidden="true"></i></em></h1>
+<p class="intro">I’m David Marco, a web designer in Miami. I build landing pages in <span class="days">3–4</span> business days, <a href="#pricing">starting at&nbsp;<strong>$349</strong></a>.</p>
+<div class="actions">
+<button class="btn primary" data-open="quote"><span>Get a quote</span><svg><use href="#up"></use></svg></button>
+<a href="#work" class="worklink"><span>View work</span><svg><use href="#down"></use></svg></a></div>
+<a class="proof" href="https://g.page/r/CXDAESpnKGIWEBM" target="_blank" rel="noopener">
+<span class="faces"><img alt="" src="assets/aren.webp" width="192" height="192"><img alt="" src="assets/armine.webp" width="192" height="192"><img alt="" src="assets/rubik.webp" width="192" height="192"></span>
+<svg class="google" aria-hidden="true"><use href="#google-g"></use></svg>
+<span class="rating"><span class="stars" aria-hidden="true"><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg><svg><use href="#star"></use></svg></span>
+<span><strong>5.0</strong> <span>on Google · 10+ reviews</span></span></span></a>
+</div>
+<div id="stage" role="button" tabindex="0" aria-label="Play with DOT. Click to jump or drag to throw.">
+<picture><source media="(max-width:700px)" srcset="assets/dot-small.webp"><img class="poster" src="assets/dot-large.webp" width="1320" height="1172" alt="" fetchpriority="high"></picture>
+<canvas id="view"></canvas>
+<div class="scribble"><span>Drag me!</span>
+<svg viewBox="0 0 108 76"><path d="M101 4C97 38 72 57 57 48C44 40 60 25 69 37C79 51 48 72 6 61M18 52Q10 57 5 61L17 72"></path></svg></div>
+<svg class="rays" viewBox="0 0 62 55"><path d="M10 25Q9 14 5 5M25 30 41 9M36 44Q45 40 57 39"></path></svg>
+
+</div>
+</section></div>
+<section class="wrap band" id="work">
+<h2 class="display"><span>Selected work</span><i aria-hidden="true"></i></h2>
+<div class="cases">
+<div class="lookout" aria-hidden="true"><img src="assets/dot-peer.webp" width="360" height="175" alt="" loading="lazy" decoding="async"></div>
+<article class="case current">
+<h3><button aria-expanded="true" aria-controls="project0">AG Motors Miami<svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 14H24M14 4L24 14 14 24"></path></svg></button></h3>
+<div class="description" id="project0"><div><p>A visitor can compare daily rates, look inside each car and check dates for a Miami rental.</p>
+<a class="visit project-detail" href="projects/ag-motors-miami.html">View project</a><a href="https://agmotorsmiami.com/" class="visit" target="_blank" rel="noopener"><span>Visit site</span><svg aria-hidden="true"><use href="#up"></use></svg></a></div></div>
+<a class="art" tabindex="-1" aria-label="AG Motors Miami" href="https://agmotorsmiami.com/" target="_blank" rel="noopener">
+<div class="screen"><img loading="lazy" src="assets/ag-motors-miami-macbook.webp" alt="AG Motors Miami — Miami car rental website" width="1440" height="945"></div></a>
+</article>
+<article class="case">
+<h3><button aria-expanded="false" aria-controls="project1">Aurique by Diana<svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 14H24M14 4L24 14 14 24"></path></svg></button></h3>
+<div class="description" id="project1"><div><p>Diana’s clients can see her work, check the price of a manicure and book in English or Spanish.</p>
+<a class="visit project-detail" href="projects/aurique-by-diana.html">View project</a><a href="https://auriquebydiana.com/" class="visit" target="_blank" rel="noopener"><span>Visit site</span><svg aria-hidden="true"><use href="#up"></use></svg></a></div></div>
+<a class="art" tabindex="-1" aria-label="Aurique by Diana" href="https://auriquebydiana.com/" target="_blank" rel="noopener">
+<div class="screen"><img loading="lazy" src="assets/aurique-by-diana-macbook.webp" alt="Aurique by Diana — Nail salon website and online booking" width="1440" height="945"></div></a>
+</article>
+<article class="case">
+<h3><button aria-expanded="false" aria-controls="project2">Resto Bistro<svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 14H24M14 4L24 14 14 24"></path></svg></button></h3>
+<div class="description" id="project2"><div><p>A breakfast menu you can read on your phone, with prices next to each dish and a table reservation just above it.</p>
+<a class="visit project-detail" href="projects/resto-bistro.html">View project</a><a href="https://davamarco.github.io/restobistro/" class="visit" target="_blank" rel="noopener"><span>Visit site</span><svg aria-hidden="true"><use href="#up"></use></svg></a></div></div>
+<a class="art" tabindex="-1" aria-label="Resto Bistro" href="https://davamarco.github.io/restobistro/" target="_blank" rel="noopener">
+<div class="screen"><img loading="lazy" src="assets/resto-bistro-macbook.webp" alt="Resto Bistro — Restaurant menu website" width="1440" height="945"></div></a>
+</article>
+</div>
+</section>
+<section class="wrap voices" id="reviews" aria-label="Client reviews">
+<div class="review-source">
+<a href="https://g.page/r/CXDAESpnKGIWEBM" rel="noopener" target="_blank"><svg aria-hidden="true" class="google"><use href="#google-g"></use></svg><span>Google reviews</span><svg aria-hidden="true"><use href="#up"></use></svg></a>
+<span class="stars" aria-label="5 out of 5 stars" role="img"><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg><svg aria-hidden="true"><use href="#star"></use></svg></span>
+</div>
+<div id="quotes" aria-live="polite" aria-atomic="true">
+<figure>
+<blockquote>“David was professional, responsive, and attentive to every detail throughout the entire process.”</blockquote>
+<figcaption><img width="192" height="192" src="assets/aren.webp" alt="" loading="lazy"><span>Aren Gevondian<small></small></span></figcaption>
+</figure>
+<figure aria-hidden="true">
+<blockquote>“Everything turned out beautiful, simple, and convenient.”</blockquote>
+<figcaption><img width="192" height="192" src="assets/armine.webp" alt="" loading="lazy"><span>Armine Oganesian<small></small></span></figcaption>
+</figure>
+<figure aria-hidden="true">
+<blockquote>“I work as a personal driver, and now people can easily submit a booking request and get in touch with me through the website.”</blockquote>
+<figcaption><img width="192" height="192" src="assets/rubik.webp" alt="" loading="lazy"><span>Rubik Gevondian<small></small></span></figcaption>
+</figure>
+<figure aria-hidden="true">
+<blockquote>“The website is clean, modern, and feels like a perfect fit for my business.”</blockquote>
+<figcaption><span class="initials" aria-hidden="true">AM</span><span>A Melkonyan<small></small></span></figcaption>
+</figure>
+</div>
+<div class="turn-review" hidden="">
+<button aria-controls="quotes" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"></path></svg></button>
+<button aria-controls="quotes" aria-label="Next review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12H21m-7-7 7 7-7 7"></path></svg></button>
+</div>
+</section>
+<section class="wrap" id="about">
+<div class="portrait"><img src="assets/david.webp" alt="David Marco" loading="lazy" width="1600" height="892"></div>
+<div class="bio">
+<h2 class="display"><span>I’m David Marco</span><i aria-hidden="true"></i></h2>
+<p>I design and build websites in Miami. When you message me on WhatsApp, I’m the one who replies.</p>
+<p>My first question is what people come to you for. Diana’s clients want a close look at her nail work before they book. Someone renting a car wants to see the interior and check the rate for their dates. That’s where I start the design.</p>
+<a class="visit" href="https://www.instagram.com/davitoo7/" target="_blank" rel="noopener">Instagram <svg aria-hidden="true"><use href="#up"></use></svg></a>
+</div></section>
+<section id="pricing"><div class="wrap band">
+<h2 class="display"><span>Pricing</span><i aria-hidden="true"></i></h2>
+<div class="rates">
+<article>
+<h3>Start</h3>
+<div class="fee"><span>$</span>349</div>
+<p>One page for one service or offer.</p>
+<ul><li>Mobile and desktop layouts</li>
+<li>Contact form</li>
+<li>Basic SEO and help going live</li>
+<li>One revision after launch</li></ul>
+<div class="delivery">3–4 business days</div>
+<button class="btn" data-open="quote" data-plan="0"><span>Choose Start</span><svg aria-hidden="true"><use href="#up"></use></svg></button>
+</article>
+<article class="feature">
+<div class="seat" aria-hidden="true"><img src="assets/dot-sit.webp" width="432" height="408" alt="" loading="lazy" decoding="async"></div>
+<h3>Business</h3>
+<div class="fee"><span>$</span>699</div>
+<p>A landing page with separate sections for your services.</p>
+<ul><li>Animation and scroll effects</li>
+<li>Inquiries sent to WhatsApp</li>
+<li>Advanced SEO, domain and hosting setup</li>
+<li>3 revisions and 30 days of support</li></ul>
+<div class="delivery">5–7 business days</div>
+<button class="btn" data-open="quote" data-plan="1"><span>Choose Business</span><svg aria-hidden="true"><use href="#up"></use></svg></button>
+</article>
+<article>
+<h3>Premium</h3>
+<div class="fee"><span>$</span>1,199</div>
+<p>Up to five individually designed pages.</p>
+<ul><li>Everything in Business</li>
+<li>Advanced analytics</li>
+<li>A personal walkthrough of your site</li>
+<li>5 revisions and 60 days of priority support</li></ul>
+<div class="delivery">10–14 business days</div>
+<button class="btn" data-open="quote" data-plan="2"><span>Choose Premium</span><svg aria-hidden="true"><use href="#up"></use></svg></button>
+</article>
+</div></div></section>
+<section class="wrap band" id="faq">
+<h2 class="display"><span>FAQ</span><i aria-hidden="true"></i></h2>
+<div><details><summary><span>What should I send you first?</span><i aria-hidden="true"></i></summary><p>Send me a link to your business or a few lines about it. Tell me what you want visitors to do and whether you have a date in mind. If you already have photos or a logo, I’d love to see them.</p></details>
+<details><summary><span>How soon can we launch?</span><i aria-hidden="true"></i></summary><p>Allow 3–4 business days for Start, 5–7 for Business and 10–14 for Premium. We’ll agree on a launch date before I start.</p></details>
+<details><summary><span>Can you help with the domain and hosting?</span><i aria-hidden="true"></i></summary><p>Yes. If you already own a domain, I’ll help connect it. If you’re starting from scratch, I can help you pick a name, set up hosting and publish the site.</p></details>
+<details><summary><span>What if I need changes after delivery?</span><i aria-hidden="true"></i></summary><p>You have 14 days after delivery to request the revisions in your plan. Start includes one, Business includes three and Premium includes five. We can agree on additional work separately.</p></details>
+<details><summary><span>Do you work outside Miami?</span><i aria-hidden="true"></i></summary><p>I’m based in Miami and work remotely with business owners around the world. We can discuss your project in English or Russian.</p></details></div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="closing"><button data-open="quote" class="display"><span>Let’s talk</span><svg aria-hidden="true"><use href="#up"></use></svg></button>
+<div class="peek" aria-hidden="true"><div><b></b><b></b></div></div></div>
+<div class="footline"><a href="tel:+19544455820">+1 (954) 445-5820</a>
+<a href="https://wa.me/19544455820" target="_blank" rel="noopener">WhatsApp <svg aria-hidden="true"><use href="#up"></use></svg></a>
+<a href="https://www.instagram.com/davitoo7/" target="_blank" rel="noopener">Instagram <svg aria-hidden="true"><use href="#up"></use></svg></a>
+<a href="#home"><span>Back to top</span><svg><use href="#down"></use></svg></a></div>
+<div class="fineprint">
+<span>© 2026 David Marco Web Studio. All rights reserved.</span>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="terms-conditions.html">Terms &amp; Conditions</a>
+</div>
+</div></footer>
+<dialog id="modal" aria-labelledby="title"><button class="dismiss" aria-label="Close"><svg><use href="#close"></use></svg></button><div id="panel">
+<div class="quote-top"><h2 id="title" class="display"><span>Let’s talk</span><i aria-hidden="true"></i></h2><img src="assets/dot-peer.webp" alt="" width="360" height="175" loading="lazy"></div>
+<form id="inquiry" method="dialog">
+<label for="client">Your name</label>
+<input id="client" maxlength="70" autocomplete="given-name" type="text">
+<label for="plan">Website package</label>
+<select id="plan"><option value="-1">Help me choose</option></select>
+<label for="brief">What should your website do?</label>
+<textarea id="brief" rows="3" maxlength="650"></textarea>
+<button type="submit" class="btn primary" id="wa"><svg aria-hidden="true"><use href="#whatsapp"></use></svg><span>Continue to WhatsApp</span><svg aria-hidden="true"><use href="#up"></use></svg></button>
+<small>You’ll see a draft in WhatsApp. Review it and tap Send.</small>
+</form>
+</div></dialog>
+<script>(()=>{
+const $=id=>document.getElementById(id),modal=$('modal'),plans=['Start','Business','Premium'],prices=[...document.querySelectorAll('.fee')].map(e=>e.textContent.slice(1)),L=(a,b)=>ru?b:a
+const localized=document.documentElement.hasAttribute('data-localized')
+let ru=document.documentElement.lang==='ru'
+window.addEventListener('pageshow',e=>{if(!localized&&e.persisted)try{lang(localStorage.getItem('dm_lang')==='ru'?'ru':'en')}catch{}})
+const translated=[...document.querySelectorAll('[data-ru]')].map(el=>[el,el.innerHTML])
+function lang(set){
+ ru=set==='ru';document.documentElement.lang=ru?'ru':'en'
+ document.title=L('David Marco — Custom Web Design for Small Businesses in Miami','Давид Марко — создание сайтов для малого бизнеса в Майами')
+ $('lang').querySelector('b').textContent=set.toUpperCase()
+ translated.forEach(([el,txt])=>el.innerHTML=L(txt,el.dataset.ru))
+ document.querySelectorAll('[data-label]').forEach(el=>{el.dataset.original??=el.getAttribute('aria-label');el.setAttribute('aria-label',L(el.dataset.original,el.dataset.label))})
+ try{localStorage.setItem('dm_lang',set)}catch{}
+ toggleLang(false)
+ requestAnimationFrame(alignLens)
+}
+function toggleLang(open){$('langs').hidden=!open;$('lang').setAttribute('aria-expanded',open)}
+function menu(open){$('nav').classList.toggle('open',open);$('burger').setAttribute('aria-expanded',open)}
+$('lang').onclick=()=>{menu(false);toggleLang($('langs').hidden)}
+$('burger').onclick=()=>menu(!$('nav').classList.contains('open'))
+for(let b of $('langs').children)b.onclick=()=>{if(localized){toggleLang(false);b.hash=location.hash;return}lang(b.lang);$('lang').focus();window.playDot?.('wave')}
+document.addEventListener('click',e=>{
+ if(!e.target.closest('.language'))toggleLang(false)
+ if(!e.target.closest('#burger'))menu(false)
+ const btn=e.target.closest('[data-open]')
+ if(btn)show(btn.dataset.open,Number(btn.dataset.plan??-1))
+})
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggleLang(false);menu(false)}})
+modal.querySelector('.dismiss').onclick=()=>modal.close()
+modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}}
+const plan=$('plan'),client=$('client'),brief=$('brief')
+plans.forEach((name,i)=>plan.add(new Option(name+' · $'+prices[i],String(i))))
+function show(type,choice=-1){
+ if(choice>=0)plan.value=String(choice)
+ client.placeholder=L('First name (optional)','Имя (по желанию)')
+ brief.placeholder=L('I run a salon in Miami. I’d like clients to see prices and book online.','У меня салон в Майами. Хочу, чтобы клиенты видели цены и могли записаться онлайн.')
+ if(!modal.open)modal.showModal()
+ modal.scrollTop=0;modal.querySelector('.dismiss').focus({preventScroll:true})
+}
+$('inquiry').addEventListener('submit',event=>{
+ event.preventDefault()
+ const name=client.value.trim(),request=brief.value.trim()
+ const message=[name?L('Hi David! I’m ','Привет, Давид! Меня зовут ')+name+'.':L('Hi David!','Привет, Давид!')]
+ message.push(plan.selectedIndex>0?L('I’m interested in the website package ','Меня интересует тариф ')+plan.selectedOptions[0].text+'.':L('Could you help me choose a website package?','Помоги, пожалуйста, выбрать тариф для сайта.'))
+ if(request)message.push('',request)
+ const url='https://wa.me/19544455820?text='+encodeURIComponent(message.join('\n').replace(/[\uD800-\uDFFF]/gu,'�'))
+ window.open(url,'_blank','noopener,noreferrer')
+})
+// Glass highlight tracks either the pointer, keyboard focus or the section in view.
+const nav=$('nav'),lens=nav.querySelector('i'),links=[...nav.querySelectorAll('a')]
+// Only explicit anchor navigation should animate, never focus changes or resizing.
+document.addEventListener('click',e=>{
+ const link=e.target.closest('a[href^="#"]')
+ if(!link||e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+ const dest=document.getElementById(link.hash.slice(1))
+ if(!dest||dest.closest('#offline-legal')||document.body.classList.contains('reading'))return
+ e.preventDefault()
+ if(location.hash!==link.hash)history.pushState(null,'',link.hash)
+ dest.setAttribute('tabindex','-1')
+ dest.focus({preventScroll:true})
+ dest.addEventListener('blur',()=>dest.removeAttribute('tabindex'),{once:true})
+ dest.scrollIntoView({behavior:reduced.matches||document.documentElement.dataset.quality==='light'?'instant':'smooth',block:'start'})
+})
+const chapters=links.map(a=>document.querySelector(a.hash))
+const bar=document.querySelector('.bar'),compact=matchMedia('(max-width:800px)')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+let hovering=null,current=null,scheduled=false
+function alignLens(){
+ const active=hovering||links.find(a=>a.matches(':focus-visible'))||current
+ lens.classList.toggle('lit',!!active&&!compact.matches)
+ if(!active||compact.matches)return
+ lens.style.setProperty('--x',active.offsetLeft+'px')
+ lens.style.setProperty('--w',active.offsetWidth+'px')
+}
+function followPage(){
+ scheduled=false
+ bar.classList.toggle('scrolled',scrollY>32)
+ let match=null
+ chapters.forEach((chapter,i)=>{if(chapter.getBoundingClientRect().top<=innerHeight*.34+40)match=links[i]})
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-5)match=links.at(-1)
+ if(current!==match){
+ current?.removeAttribute('aria-current')
+ current=match
+ current?.setAttribute('aria-current','location')
+ alignLens()
+ }
+}
+addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(followPage)}},{passive:true})
+nav.addEventListener('pointerover',e=>{
+ const item=e.target.closest('a')
+ if(item&&item!==hovering&&!compact.matches){hovering=item;alignLens()}
+})
+let glintId=0,glintX
+nav.addEventListener('pointermove',e=>{
+ if(reduced.matches||compact.matches||document.documentElement.dataset.quality==='light')return
+ glintX=e.clientX
+ if(glintId)return
+ glintId=requestAnimationFrame(()=>{
+ glintId=0
+ const x=glintX-nav.getBoundingClientRect().left
+ nav.style.setProperty('--mx',x+'px')
+ if(hovering)lens.style.setProperty('--gx',Math.min(88,Math.max(12,100*(x-hovering.offsetLeft)/hovering.offsetWidth))+'%')
+})
+})
+nav.addEventListener('pointerleave',()=>{cancelAnimationFrame(glintId);glintId=0;hovering=null;nav.style.removeProperty('--mx');lens.style.removeProperty('--gx');alignLens()})
+nav.addEventListener('focusin',alignLens)
+nav.addEventListener('focusout',()=>requestAnimationFrame(alignLens))
+new ResizeObserver(alignLens).observe(nav)
+compact.addEventListener('change',()=>{menu(false);hovering=null;alignLens()})
+followPage()
+const items=[...document.querySelectorAll('.case')],stacked=matchMedia('(max-width:700px)')
+let selected=0
+function chooseProject(index){
+ if(index!==selected&&!stacked.matches)document.dispatchEvent(new Event('projectchange'))
+ selected=index
+ items.forEach((item,i)=>{
+ const chosen=index===i,expanded=stacked.matches||chosen
+ item.classList.toggle('current',chosen)
+ const button=item.querySelector('button')
+ button.disabled=stacked.matches
+ button.setAttribute('aria-expanded',expanded)
+ item.querySelector('.description').inert=!expanded
+ item.querySelector('.art').inert=!expanded
+ })
+}
+items.forEach((item,i)=>item.querySelector('button').onclick=()=>chooseProject(i))
+stacked.addEventListener('change',()=>chooseProject(selected))
+chooseProject(selected)
+const reviews=$('quotes'),slides=Array.from(reviews.children),switches=document.querySelector('.turn-review')
+let review=0
+function turnReview(step){
+ slides[review].setAttribute('aria-hidden','true')
+ review=(review+step+slides.length)%slides.length
+ const current=slides[review]
+ current.removeAttribute('aria-hidden')
+ if(!reduced.matches&&document.documentElement.dataset.quality!=='light')
+  current.animate?.([{opacity:.45,transform:'translateX('+step*7+'px)'},{opacity:1,transform:'none'}],{duration:210,easing:'ease-out'})
+}
+switches.hidden=false
+switches.firstElementChild.onclick=()=>turnReview(-1)
+switches.lastElementChild.onclick=()=>turnReview(1)
+const face=document.querySelector('.peek')
+let eyeFrame=0
+document.querySelector('footer').addEventListener('pointermove',e=>{
+ if(reduced.matches||e.pointerType==='touch'||eyeFrame||document.documentElement.dataset.quality==='light')return
+ eyeFrame=requestAnimationFrame(()=>{
+ eyeFrame=0
+ const r=face.getBoundingClientRect(),x=e.clientX-r.left-r.width*.5,y=e.clientY-r.top-r.height*.57
+ const scale=38/Math.max(40,Math.hypot(x,y))
+ face.style.setProperty('--dx',x*scale+'%')
+ face.style.setProperty('--dy',y*scale+'%')
+ })
+})
+try{if(!localized&&localStorage.getItem('dm_lang')==='ru')lang('ru')}catch{}
+document.querySelector('.logo').onclick=()=>window.playDot?.('wave')
+document.querySelectorAll('.actions button,.tools .dark').forEach(el=>el.addEventListener('pointerenter',()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)window.playDot?.('wave')}))
+})()
+
+;(()=>{
+ const root=document.documentElement
+ const still=matchMedia('(prefers-reduced-motion: reduce)')
+ const compact=matchMedia('(max-width:800px)')
+ if(!('IntersectionObserver' in window)||!Element.prototype.animate||still.matches)return
+ const canMove=()=>!still.matches&&root.dataset.quality!=='light'&&!document.hidden
+ const find=s=>document.querySelector(s)
+ const easing='cubic-bezier(.17,.85,.22,1)'
+ // Effects only run when the element is seen. Its normal CSS is always the end state.
+ function play(node,frames,duration,delay=0,curve=easing){
+  if(!canMove()||!node||!node.getClientRects().length)return
+  node.animate(frames,{duration,delay,fill:'backwards',easing:curve})
+ }
+ function arrive(node,delay=0){
+  play(node,[{transform:'translateY(19px)',opacity:.24},{transform:'translateY(0)',opacity:1}],540,delay)
+ }
+ const entrances=new Map()
+ const observer=new IntersectionObserver(entries=>{
+  for(const item of entries){
+   if(!item.isIntersecting)continue
+   const el=item.target
+   observer.unobserve(el)
+   if(item.boundingClientRect.bottom>0&&item.boundingClientRect.top>20)entrances.get(el)?.()
+   entrances.delete(el)
+  }
+ },{rootMargin:'0px 0px -6% 0px',threshold:0})
+ function once(node,cb){if(node){entrances.set(node,cb);observer.observe(node)}}
+ for(const heading of document.querySelectorAll('main h2.display')){
+  once(heading,()=>{
+   arrive(heading)
+   play(heading.querySelector('i'),[
+    {transform:'translate(-1.35em,-.55em) scale(.35)',opacity:0},
+    {transform:'translate(-.58em,0) scale(1.14,.82)',opacity:1,offset:.46},
+    {transform:'translate(-.23em,-.23em) scale(1)',offset:.71},
+    {transform:'translate(0,0) scale(1)'}],590,90,'ease-out')
+  })
+ }
+ const peer=find('.lookout img'),seat=find('.seat img')
+ once(find('.lookout'),()=>play(peer,[{transform:'translateY(96%) rotate(10deg)'},{transform:'translateY(0) rotate(0)'}],590,85))
+ document.addEventListener('projectchange',()=>{
+  if(compact.matches)return
+  play(peer,[{transform:'translateY(0)'},{transform:'translateY(92%) rotate(8deg)',offset:.31},{transform:'translateY(0)'}],440,0,'ease-in-out')
+ })
+ const portrait=find('.portrait')
+ once(portrait,()=>{
+  play(portrait,[{transform:'scale(.93) translateY(6%)'},{transform:'none'}],720)
+  play(portrait.querySelector('img'),[{transform:'translateX(7%) rotate(3deg)'},{transform:'none'}],840)
+ })
+ const feature=find('.feature')
+ once(feature,()=>{
+  if(!compact.matches)play(feature,[{transform:'translateY(25px) scale(.96)'},{transform:'translateY(-3px) scale(1)',offset:.78},{transform:'none'}],560)
+  play(seat,[
+   {transform:'translateY(-29%) rotate(-13deg)',opacity:0},
+   {transform:'translateY(0) scale(1.06,.93)',offset:.48,opacity:1},
+   {transform:'translateY(-9%) rotate(5deg)',offset:.71},
+   {transform:'none'}],600,75,'ease-out')
+ })
+ const rateArea=find('.rates')
+ let last=null
+ function lean(event){
+  if(!canMove()||compact.matches||event.pointerType==='touch'||seat.getAnimations().length)return
+  const article=event.target.closest('article')
+  if(!article||last===article)return
+  last=article
+  const dir=article===feature?0:article===rateArea.firstElementChild?-1:1
+  play(seat,[{transform:'none'},{transform:'translate('+dir*6+'%,-8%) rotate('+dir*10+'deg)',offset:.45},{transform:'none'}],435,0,'ease-in-out')
+ }
+ rateArea.addEventListener('pointerover',lean)
+ rateArea.addEventListener('focusin',lean)
+ rateArea.addEventListener('pointerleave',()=>{last=null})
+ const peek=find('.peek>div')
+ once(find('.peek'),()=>play(peek,[{transform:'translateY(70%)'},{transform:'translateY(7%)',offset:.67},{transform:'translateY(13%)'}],560))
+ const cancel=()=>{
+  if(still.matches||root.dataset.quality==='light'){
+   observer.disconnect()
+   entrances.clear()
+   for(const a of document.getAnimations())a.cancel()
+  }
+ }
+ still.addEventListener('change',cancel)
+ new MutationObserver(cancel).observe(root,{attributes:true,attributeFilter:['data-quality']})
+})()
+</script>
+<script>(()=>{
+const stage=document.getElementById('stage'),modal=document.getElementById('modal')
+const motion=matchMedia('(prefers-reduced-motion: reduce)')
+const connection=navigator.connection
+function chooseProfile(){
+ const compact=matchMedia('(pointer: coarse), (max-width: 700px)').matches
+ const cores=navigator.hardwareConcurrency,gb=navigator.deviceMemory
+ if(motion.matches||connection?.saveData||/^(slow-)?2g$/.test(connection?.effectiveType)
+    ||cores<=2||gb<=2||!window.WebGL2RenderingContext)return 'light'
+ if(compact&&(cores<=4||gb<=4||(!cores&&!gb)))return 'light'
+ return compact?'phone':'desktop'
+}
+const profile=chooseProfile()
+document.documentElement.dataset.quality=profile
+let visible=false,scrolling=false,settle,scheduled=false,loaded=false,disabled=profile==='light'
+const canRun=()=>visible&&!document.hidden&&!modal.open&&!scrolling&&!motion.matches
+const sync=()=>{
+ const go=canRun()&&!disabled
+ if(go&&!window.dotController)window.dispatchEvent(new Event('dotresume'))
+ window.dotController?.run(go)
+ if(!go||scheduled||loaded)return
+ scheduled=true
+ const load=()=>{
+  scheduled=false
+  if(!canRun()||disabled)return
+  loaded=true
+  const script=document.createElement('script')
+script.src='dot.js'
+script.onerror=window.dotFallback
+document.head.append(script)
+ }
+ if(window.requestIdleCallback)requestIdleCallback(load,{timeout:850})
+ else setTimeout(load,50)
+}
+window.dotCanStart=()=>!disabled&&canRun()
+window.dotFallback=()=>{
+ disabled=true
+ window.dispatchEvent(new Event("dotresume"))
+ window.dotController?.run(false)
+ window.playDot=undefined
+ document.documentElement.dataset.quality='light'
+ stage.classList.remove('ready','moving')
+ stage.classList.add('static')
+ stage.removeAttribute('data-label')
+ const label=()=>stage.setAttribute('aria-label',motion.matches?'DOT':document.documentElement.lang==='ru'?'Нажми, чтобы DOT подпрыгнул':'Tap to make DOT jump')
+ stage.setAttribute('role',motion.matches?'img':'button')
+ if(motion.matches)stage.removeAttribute('tabindex')
+ else stage.tabIndex=0
+ label()
+ if(!stage.dataset.fallback){
+  stage.dataset.fallback='1'
+  new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+ }
+}
+const bounce=()=>{
+ if(motion.matches||stage.classList.contains('ready'))return
+ const img=stage.querySelector('img')
+ if(!img.animate||img.getAnimations?.().length)return
+ img.animate([{transform:'translateY(0)'},{transform:'translateY(-7%)',offset:.4},{transform:'translateY(0)'}],{duration:410,easing:'ease-in-out'})
+}
+stage.addEventListener('click',bounce)
+stage.addEventListener('keydown',e=>{
+ if(!stage.classList.contains('ready')&&['Enter','Space'].includes(e.code)){e.preventDefault();bounce()}
+})
+motion.addEventListener('change',()=>{
+ if(window.dotController)window.dotController.dispose()
+ else window.dotFallback()
+})
+if(disabled){window.dotFallback();return}
+new IntersectionObserver(([entry])=>{
+ visible=entry.isIntersecting&&entry.intersectionRatio>=.08
+ sync()
+},{threshold:[0,.08]}).observe(stage)
+document.addEventListener('visibilitychange',sync)
+window.addEventListener('pagehide',()=>window.dotController?.run(false))
+window.addEventListener('pageshow',sync)
+new MutationObserver(sync).observe(modal,{attributes:true,attributeFilter:['open']})
+window.addEventListener('scroll',()=>{
+ if(disabled||(!visible&&!scrolling))return
+ if(!scrolling){scrolling=true;sync()}
+ clearTimeout(settle)
+ settle=setTimeout(()=>{scrolling=false;sync()},150)
+},{passive:true})
+})()
+</script><!--The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+anton
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+oswald
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+caveat
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+golos-text
+Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+</body></html>

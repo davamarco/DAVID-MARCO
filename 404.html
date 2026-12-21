@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#fbf7ef">
+<title>404 · Page not found — David Marco</title>
+<link rel="stylesheet" href="/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf7ef;color:#181614;font:16px Text,Arial,sans-serif}
+a{color:inherit;text-decoration:none}header{width:min(88%,1450px);margin:auto;display:flex;justify-content:space-between;align-items:center;height:clamp(75px,12svh,110px);border-bottom:1px solid #23160f33}
+.logo svg{width:clamp(65px,6vw,96px);display:block;fill:none;stroke:currentColor;stroke-width:13.8;stroke-linecap:round;stroke-linejoin:round;--hot:#ff570f}
+header>a:last-child{font-weight:530;font-size:15px}
+main{text-align:center;min-height:calc(95svh - clamp(75px,12svh,110px));display:grid;align-content:center;padding:40px 0 60px;justify-items:center}
+.code{position:relative;display:flex;align-items:center;justify-content:center;font:400 min(40vw,41svh,440px)/1 Headline,Impact,sans-serif;isolation:isolate}
+.code img{display:block;width:1.23em;height:auto;margin:0 -.12em;position:relative;transform:rotate(-9deg);z-index:1}
+.code span:last-child{color:#ff570f}
+.code:after{content:"";position:absolute;width:60%;height:8%;bottom:-1%;background:radial-gradient(ellipse,#49200838,transparent 65%);z-index:-1}
+h1{font-size:clamp(28px,4.2vw,65px);letter-spacing:-.055em;line-height:1.1;margin:clamp(30px,5svh,58px) 5% 10px;text-wrap:balance}
+p{font-size:clamp(15px,1.35vw,20px);line-height:1.5;letter-spacing:-.018em;color:#51483f;margin:0 8%;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 28px;margin:32px 14px 0}
+nav a{font-weight:570;letter-spacing:-.03em}nav a:first-child{display:flex;align-items:center;gap:16px;background:#ff570f;padding:17px 24px;border-radius:40px}
+nav a:last-child,header>a:last-child:hover{text-decoration:underline;text-underline-offset:5px}
+@media(prefers-reduced-motion:no-preference){.code img{animation:land .72s ease-out}@keyframes land{0%{transform:translateY(-13%) rotate(6deg)}56%{transform:translateY(1%) rotate(-12deg)}78%{transform:translateY(-3%) rotate(-6deg)}}}
+@media(max-width:460px){nav{gap:18px;font-size:14px}nav a:first-child{padding:15px 19px}}
+</style></head>
+<body>
+<header><a class="logo" href="/" aria-label="David Marco"><svg viewBox="0 0 110 52"><circle cx="21" cy="31" r="13.5"></circle><path d="M34.5 7V44.5 31C34.5 13 60 13 60 31V44.5 31C60 13 85.5 13 85.5 31V44.5"></path><circle cx="103" cy="44.5" r="6.9" fill="var(--hot)" stroke="none"></circle></svg></a><a href="/#pricing" data-ru="Стоимость">Pricing</a></header>
+<main>
+<div class="code" aria-hidden="true"><span>4</span><img width="720" height="639" src="/assets/dot-small.webp" alt=""><span>4</span></div>
+<h1 aria-label="404 — Page not found" data-ru="Страница не найдена">Page not found</h1>
+<p data-ru="DOT проверил ссылку. По этому адресу ничего нет.">DOT checked the link. There’s nothing here.</p>
+<nav><a href="/"><span aria-hidden="true">←</span><span data-ru="На главную">Back home</span></a><a href="/#work" data-ru="Мои работы">View my work</a></nav>
+</main>
+<script>
+if(location.pathname.startsWith('/ru/')){
+ document.documentElement.lang='ru'
+ document.title='404 · Страница не найдена — Давид Марко'
+ document.querySelector('h1').setAttribute('aria-label','404 — Страница не найдена')
+ document.querySelectorAll('[data-ru]').forEach(el=>el.textContent=el.dataset.ru)
+ document.querySelectorAll('a').forEach(el=>el.href='/ru/'+el.hash)
+}
+</script></body></html>

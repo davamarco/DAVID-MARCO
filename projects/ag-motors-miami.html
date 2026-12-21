@@ -1,282 +1,414 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AG Motors Miami — David Marco</title>
-  <meta name="description" content="AG Motors Miami — premium car rental website by David Marco. Web development case study." />
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AG Motors Miami | Miami car rental website — David Marco</title>
+<link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="../legal-style.css"><link rel="canonical" href="https://thedavidmarco.com/projects/ag-motors-miami.html"><link rel="alternate" hreflang="en" href="https://thedavidmarco.com/projects/ag-motors-miami.html" data-path="../projects/ag-motors-miami.html"><link rel="alternate" hreflang="ru" href="https://thedavidmarco.com/ru/projects/ag-motors-miami.html" data-path="../ru/projects/ag-motors-miami.html"><link rel="alternate" hreflang="x-default" href="https://thedavidmarco.com/projects/ag-motors-miami.html" data-path="../projects/ag-motors-miami.html"><meta property="og:title" content="AG Motors Miami | Miami car rental website — David Marco"><meta property="og:description" content="Before asking about availability, a driver wants to know what a car costs per day and what it looks like inside. I designed the AG Motors Miami website around those two questions."><meta property="og:type" content="article"><meta property="og:site_name" content="David Marco Web Studio"><meta property="og:locale" content="en_US"><meta property="og:url" content="https://thedavidmarco.com/projects/ag-motors-miami.html"><meta property="og:image" content="https://thedavidmarco.com/assets/ag-motors-miami.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="AG Motors Miami | Miami car rental website — David Marco"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AG Motors Miami | Miami car rental website — David Marco"><meta name="twitter:description" content="Before asking about availability, a driver wants to know what a car costs per day and what it looks like inside. I designed the AG Motors Miami website around those two questions."><meta name="twitter:image" content="https://thedavidmarco.com/assets/ag-motors-miami.jpg"><meta name="description" content="Before asking about availability, a driver wants to know what a car costs per day and what it looks like inside. I designed the AG Motors Miami website around those two questions."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff570e'/%3E%3C/svg%3E"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemPage","@id":"https://thedavidmarco.com/projects/ag-motors-miami.html#page","url":"https://thedavidmarco.com/projects/ag-motors-miami.html","name":"AG Motors Miami | Miami car rental website — David Marco","description":"Before asking about availability, a driver wants to know what a car costs per day and what it looks like inside. I designed the AG Motors Miami website around those two questions.","inLanguage":"en","isPartOf":{"@id":"https://thedavidmarco.com/#website"}},{"@type":"WebSite","@id":"https://thedavidmarco.com/#website","name":"David Marco Web Studio","url":"https://thedavidmarco.com/"},{"@type":"CreativeWork","name":"AG Motors Miami","author":{"@type":"Person","name":"David Marco"},"url":"https://thedavidmarco.com/projects/ag-motors-miami.html","about":{"@type":"WebSite","url":"https://agmotorsmiami.com/"}}]}</script></head>
+<body class="docpage">
+<header><a class="logo" href="../" aria-label="David Marco"><svg viewBox="0 0 110 52"><circle cx="21" cy="31" r="13.5"></circle><path d="M34.5 7V44.5 31C34.5 13 60 13 60 31V44.5 31C60 13 85.5 13 85.5 31V44.5"></path><circle cx="103" cy="44.5" r="6.9" fill="var(--hot)" stroke="none"></circle></svg></a><a class="home-link" href="../">Back to home</a><a class="locale" lang="ru" href="../ru/projects/ag-motors-miami.html">Русский</a></header>
+<main><article class="legal-text case-page"><h1>AG Motors Miami</h1><p class="line-2">Miami car rental website</p><img width="1440" height="945" src="../assets/ag-motors-miami-macbook.webp" alt="AG Motors Miami"><p>Before asking about availability, a driver wants to know what a car costs per day and what it looks like inside. I designed the AG Motors Miami website around those two questions.</p><p>The daily rate gives visitors a way to compare cars. Interior photos help them choose between models. Once they have a car in mind, they can check dates for their Miami trip.</p><div class="case-links"><a href="https://agmotorsmiami.com/">Visit site ↗</a><a href="../#pricing">See pricing →</a></div></article></main>
+<footer><div class="fineprint">
+<span>© 2026 David Marco Web Studio. All rights reserved.</span>
+<a href="../privacy-policy.html">Privacy Policy</a>
+<a href="../terms-conditions.html">Terms &amp; Conditions</a>
+</div></footer>
+<!--The MIT License
 
-  <!-- Runs synchronously before #preloader ever paints, so an internal
-       navigation within the same tab session can skip the intro with zero
-       flash — see the .skip-preloader rule in style.css and initPreloader()
-       in main.js. -->
-  <script>
-    (function () {
-      try {
-        var nav = performance.getEntriesByType('navigation')[0];
-        var isReload = nav && nav.type === 'reload';
-        var fromSite = !!document.referrer && new URL(document.referrer).origin === location.origin;
-        var visited = sessionStorage.getItem('dm_visited') === '1' || fromSite;
-        if (visited && !isReload) document.documentElement.classList.add('skip-preloader');
-        sessionStorage.setItem('dm_visited', '1');
-      } catch (e) {}
-    })();
-  </script>
+Copyright © 2010-2025 three.js authors
 
-  <!-- Preconnect -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-  <link rel="stylesheet" href="../css/style.css?v=90" />
-  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png" />
-  <link rel="apple-touch-icon" href="../assets/favicon-180.png" />
-</head>
-<body>
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
 
-<!-- ============================================================
-     PRELOADER
-     ============================================================ -->
-<div id="preloader" role="status" aria-live="polite" aria-label="Loading">
-  <div class="preloader-inner">
-    <div class="pl-word" aria-hidden="true">
-      <span class="pl-letter">d</span><span class="pl-letter">a</span><span class="pl-letter">v</span><span class="pl-letter">i</span><span class="pl-letter">d</span><span class="pl-letter pl-space">&nbsp;</span><span class="pl-letter">m</span><span class="pl-letter">a</span><span class="pl-letter">r</span><span class="pl-letter">c</span><span class="pl-letter">o</span>
-    </div>
-    <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
-  </div>
-</div>
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
 
-<!-- ============================================================
-     HEADER
-     ============================================================ -->
-<header id="header">
-    <div class="header-inner">
+anton
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 
-      <!-- Logo -->
-      <a href="../index.html#hero" class="header-logo">
-        <img src="../img/logo-128.png"
-          srcset="../img/logo-64.png 64w, ../img/logo-128.png 128w, ../img/logo-256.png 256w, ../img/logo-512.png 512w" sizes="68px"
-          alt="DAVITO logo" width="68" height="59" />
-      </a>
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
 
-      <!-- Nav (glass pill with sliding indicator) -->
-      <nav class="header-nav" id="headerNav" aria-label="Main">
-        <span class="nav-indicator" aria-hidden="true"></span>
-        <a href="../index.html#hero" class="nav-link" data-ru="Главная" data-en="Home">Главная</a>
-        <a href="../index.html#about" class="nav-link" data-ru="Про меня" data-en="About">Про меня</a>
-        <a href="../index.html#portfolio" class="nav-link" data-ru="Портфолио" data-en="Projects">Портфолио</a>
-        <a href="../index.html#pricing" class="nav-link" data-ru="Цены" data-en="Pricing">Цены</a>
-        <a href="../index.html#faq" class="nav-link" data-ru="FAQ" data-en="FAQ">FAQ</a>
-      </nav>
 
-      <!-- Right side -->
-      <div class="header-right">
-        <!-- Language switcher -->
-        <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-          <button class="lang-btn" data-lang="ru" aria-label="Русский"><span class="flag flag-ru"></span><span
-              class="lang-code">RU</span></button>
-          <button class="lang-btn" data-lang="en" aria-label="English"><span class="flag flag-us"></span><span
-              class="lang-code">EN</span></button>
-        </div>
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
 
-        <!-- CTA (same button as in the hero) -->
-        <a href="../index.html#contact" class="btn-primary header-cta" data-ru="Заказать сайт"
-          data-en="Order Website">Заказать сайт</a>
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
 
-        <!-- Hamburger -->
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
 
-    <!-- Mobile menu -->
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="../index.html#hero" class="smooth-scroll" data-ru="Главная" data-en="Home">Главная</a>
-      <a href="../index.html#about" class="smooth-scroll" data-ru="Про меня" data-en="About">Про меня</a>
-      <a href="../index.html#portfolio" class="smooth-scroll" data-ru="Портфолио" data-en="Projects">Портфолио</a>
-      <a href="../index.html#pricing" class="smooth-scroll" data-ru="Цены" data-en="Pricing">Цены</a>
-      <a href="../index.html#faq" class="smooth-scroll" data-ru="FAQ" data-en="FAQ">FAQ</a>
-      <div class="mobile-lang">
-        <button class="lang-btn" data-lang="ru"><span class="flag flag-ru"></span>Русский</button>
-        <button class="lang-btn" data-lang="en"><span class="flag flag-us"></span>English</button>
-      </div>
-      <a href="../index.html#contact" class="btn-primary" data-ru="Заказать сайт" data-en="Order Website">Заказать
-        сайт</a>
-    </div>
-  </header>
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
 
-<!-- ============================================================
-     CASE STUDY
-     ============================================================ -->
-<section class="case-hero">
-  <div class="container">
-    <div class="case-grid">
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
 
-      <div>
-        <a href="../index.html#portfolio" class="case-back">
-          <span class="case-back-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="17" y1="17" x2="7" y2="7"/>
-              <polyline points="7 17 7 7 17 7"/>
-            </svg>
-          </span>
-          <span data-ru="Назад к проектам" data-en="Back to Projects">Назад к проектам</span>
-        </a>
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
 
-        <h1 class="case-title">AG Motors Miami</h1>
-        <p class="case-desc" data-ru="AG Motors Miami — сайт компании по аренде премиальных автомобилей в Майами. David Marco взял идеи и видение клиента и воплотил их в индивидуальном цифровом опыте, продуманном под задачи и платформу, которые лучше всего подошли проекту." data-en="AG Motors Miami is a premium car rental brand based in Miami. David Marco took the client's ideas and vision and brought them to life through a tailored digital experience, shaped around the features and platform that best fit the project.">
-          AG Motors Miami — сайт компании по аренде премиальных автомобилей в Майами. David Marco взял идеи и видение клиента и воплотил их в индивидуальном цифровом опыте, продуманном под задачи и платформу, которые лучше всего подошли проекту.
-        </p>
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
 
-        <a href="https://agmotorsmiami.com/" target="_blank" rel="noopener" class="case-cta">
-          <span data-ru="Смотреть сайт" data-en="See the Site Live">See the Site Live</span>
-          <span class="case-cta-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="7" y1="17" x2="17" y2="7"/>
-              <polyline points="7 7 17 7 17 17"/>
-            </svg>
-          </span>
-        </a>
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
 
-        <div class="case-stats">
-          <div class="case-stat">
-            <span class="case-stat-label" data-ru="Категория" data-en="Category">Category</span>
-            <span class="case-stat-value" data-ru="Веб-разработка" data-en="Web Development">Web Development</span>
-          </div>
-          <div class="case-stat">
-            <span class="case-stat-label" data-ru="Стек" data-en="Stack">Stack</span>
-            <span class="case-stat-value">HTML / CSS / JS</span>
-          </div>
-          <div class="case-stat">
-            <span class="case-stat-label" data-ru="Сроки" data-en="Timeline">Timeline</span>
-            <span class="case-stat-value" data-ru="1 неделя" data-en="1 week">1 week</span>
-          </div>
-          <div class="case-stat">
-            <span class="case-stat-label" data-ru="Клиент" data-en="Client">Client</span>
-            <span class="case-stat-value">AG Motors Miami</span>
-          </div>
-        </div>
-      </div>
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
 
-      <div class="case-device case-device--portrait">
-        <img src="../img/projects/ag-motors-miami-ipad.png" alt="AG Motors Miami on iPad" class="case-device-img" width="1109" height="1596" />
-      </div>
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
 
-    </div>
-  </div>
-</section>
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
 
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-<footer id="footer">
-  <div class="container">
-    <div class="footer-top">
-      <a href="../index.html#hero" class="footer-logo">
-        <img src="../img/logo-128.png"
-             srcset="../img/logo-64.png 64w, ../img/logo-128.png 128w, ../img/logo-256.png 256w, ../img/logo-512.png 512w"
-             sizes="120px"
-             alt="DAVITO logo" width="120" height="105" />
-      </a>
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
 
-      <nav class="footer-col">
-        <span class="footer-col-label" data-ru="/Навигация/" data-en="/Navigation/">/Навигация/</span>
-        <a href="../index.html#hero"      class="footer-col-link" data-ru="Главная"   data-en="Home">Главная</a>
-        <a href="../index.html#about"     class="footer-col-link" data-ru="Про меня"  data-en="About">Про меня</a>
-        <a href="../index.html#portfolio" class="footer-col-link" data-ru="Портфолио" data-en="Projects">Портфолио</a>
-        <a href="../index.html#pricing" class="footer-col-link" data-ru="Цены" data-en="Pricing">Цены</a>
-        <a href="../index.html#faq" class="footer-col-link" data-ru="FAQ" data-en="FAQ">FAQ</a>
-      </nav>
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
 
-      <nav class="footer-col">
-        <span class="footer-col-label" data-ru="/Ресурсы/" data-en="/Resources/">/Ресурсы/</span>
-        <a href="../privacy-policy.html"   class="footer-col-link" data-ru="Политика конфиденциальности" data-en="Privacy Policy">Политика конфиденциальности</a>
-        <a href="../terms-conditions.html" class="footer-col-link" data-ru="Условия использования" data-en="Terms &amp; Conditions">Условия использования</a>
-      </nav>
-    </div>
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
 
-    <div class="footer-social-block">
-      <span class="footer-col-label" data-ru="/Соцсети/" data-en="/Socials/">/Соцсети/</span>
-      <div class="footer-social-row">
-        <a href="https://wa.me/19544455820" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="WhatsApp">
-          <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
-        </a>
-        <a href="https://g.page/r/CXDAESpnKGIWEBM/review" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="Google">
-          <svg viewBox="0 0 488 512" fill="currentColor" aria-hidden="true"><path d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"/></svg>
-        </a>
-        <a href="https://www.instagram.com/davitoo7/" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="Instagram">
-          <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
-        </a>
-        <a href="https://www.youtube.com/@davitomain" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="YouTube">
-          <svg viewBox="0 0 576 512" fill="currentColor" aria-hidden="true"><path d="M549.655 148.28c-6.281-23.64-24.041-42.396-47.655-48.685C462.923 85 288 85 288 85S113.077 85 74 99.595c-23.614 6.289-41.374 25.045-47.655 48.685-12.614 47.328-12.614 147.717-12.614 147.717s0 100.39 12.614 147.718c6.281 23.64 24.041 42.396 47.655 48.684C113.077 427 288 427 288 427s174.923 0 214-14.595c23.614-6.289 41.374-25.045 47.655-48.685 12.614-47.328 12.614-147.718 12.614-147.718s0-100.389-12.614-147.717zM240 336V176l144 80-144 80z"/></svg>
-        </a>
-        <a href="#" target="_blank" rel="noopener noreferrer" class="footer-social-item" aria-label="LinkedIn">
-          <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
-        </a>
-      </div>
-    </div>
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
 
-    <div class="footer-divider"></div>
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
 
-    <div class="footer-bottom">
-      <p class="footer-copy" data-ru="© 2026 David Marco Web Studio. Все права защищены." data-en="© 2026 David Marco Web Studio. All rights reserved.">
-        © 2026 David Marco Web Studio. Все права защищены.
-      </p>
-    </div>
-  </div>
-</footer>
+oswald
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
 
-<!-- ============================================================
-     FLOATING CONTACT BUTTON
-     ============================================================ -->
-<button type="button" class="contact-fab" id="contactFabBtn" aria-haspopup="true" aria-expanded="false" aria-controls="contactFabPanel">
-  <svg class="fab-btn-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-  </svg>
-  <span data-ru="Отправить сообщение" data-en="Send a message">Отправить сообщение</span>
-</button>
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
 
-<div class="contact-fab-panel" id="contactFabPanel" role="dialog" aria-modal="false" aria-label="Contact options">
-  <div class="fab-panel-header">
-    <span class="fab-panel-title" data-ru="Написать мне" data-en="Message me">Написать мне</span>
-    <button type="button" class="fab-panel-close" id="contactFabClose" aria-label="Close">
-      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-        <line x1="5" y1="5" x2="19" y2="19"/>
-        <line x1="19" y1="5" x2="5" y2="19"/>
-      </svg>
-    </button>
-  </div>
 
-  <a href="https://wa.me/19544455820" target="_blank" rel="noopener noreferrer" class="fab-panel-item">
-    <span class="fab-panel-icon fab-icon--whatsapp">
-      <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
-        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-      </svg>
-    </span>
-    <span class="fab-panel-text" data-ru="Написать в WhatsApp" data-en="Send to WhatsApp">Написать в WhatsApp</span>
-  </a>
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
 
-  <a href="mailto:davidmarco.prod@gmail.com" class="fab-panel-item">
-    <span class="fab-panel-icon fab-icon--email">
-      <svg viewBox="0 0 48 48" aria-hidden="true">
-        <path fill="#4caf50" d="M45,16.2l-5,2.75l-5,4.75L35,40h7c1.657,0,3-1.343,3-3V16.2z"></path>
-        <path fill="#1e88e5" d="M3,16.2l3.614,1.71L13,23.7V40H6c-1.657,0-3-1.343-3-3V16.2z"></path>
-        <polygon fill="#e53935" points="35,11.2 24,19.45 13,11.2 12,17 13,23.7 24,31.95 35,23.7 36,17"></polygon>
-        <path fill="#c62828" d="M3,12.298V16.2l10,7.5V11.2L9.876,8.859C9.132,8.301,8.228,8,7.298,8h0C4.924,8,3,9.924,3,12.298z"></path>
-        <path fill="#fbc02d" d="M45,12.298V16.2l-10,7.5V11.2l3.124-2.341C38.868,8.301,39.772,8,40.702,8h0 C43.076,8,45,9.924,45,12.298z"></path>
-      </svg>
-    </span>
-    <span class="fab-panel-text" data-ru="Написать на Email" data-en="Send to Email">Написать на Email</span>
-  </a>
-</div>
-<div class="contact-fab-overlay" id="contactFabOverlay"></div>
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
 
-<script src="../js/main.js?v=26"></script>
-</body>
-</html>
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+caveat
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+golos-text
+Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+--></body></html>
