@@ -482,3 +482,6 @@ html:lang(ru) #modal h2{font-size:clamp(30px,7.2vw,51px);line-height:1.2}
 }
 
 
+
+#pricing .pricing-scope{margin:clamp(32px,4vw,64px) auto 0;max-width:68ch;text-align:center;text-wrap:pretty;font-size:clamp(15px,1.1vw,19px);line-height:1.5;color:#d9d3ca}
+@media(max-width:800px){#pricing .pricing-scope{text-align:left;max-width:none}}
